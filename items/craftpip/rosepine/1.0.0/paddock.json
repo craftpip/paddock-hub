@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "rosepine",
+ "name": "Rosé Pine",
+ "about": "Based on Rosé Pine by Rosé Pine (MIT), with softer tones for Paddock.",
+ "file": "rosepine.json",
+ "tags": [
+  "dark"
+ ]
+}

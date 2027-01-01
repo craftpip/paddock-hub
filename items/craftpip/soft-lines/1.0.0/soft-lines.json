@@ -1,0 +1,13 @@
+{
+ "effect": 1,
+ "layers": [
+  {
+   "colour": "#000000",
+   "alpha": 0.14,
+   "pattern": "lines",
+   "size": 3,
+   "width": 1,
+   "angle": 0
+  }
+ ]
+}

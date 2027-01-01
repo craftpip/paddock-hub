@@ -1,0 +1,16 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "plugin",
+ "id": "focus-timer",
+ "name": "Focus timer",
+ "about": "Counts down in the status bar, and says when it is time for a break.",
+ "file": "focus-timer.js",
+ "screenshots": [
+  "screenshot.webp"
+ ],
+ "tags": [
+  "starter"
+ ]
+}

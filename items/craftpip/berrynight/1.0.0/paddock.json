@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "berrynight",
+ "name": "Strawberry Night",
+ "about": "A dark theme that comes with Paddock.",
+ "file": "berrynight.json",
+ "tags": [
+  "dark",
+  "original"
+ ]
+}

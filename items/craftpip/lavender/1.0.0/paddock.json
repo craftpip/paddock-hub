@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "lavender",
+ "name": "Lavender",
+ "about": "A light theme that comes with Paddock.",
+ "file": "lavender.json",
+ "tags": [
+  "light",
+  "original"
+ ]
+}

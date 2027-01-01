@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "paper",
+ "name": "Solarized",
+ "about": "Based on Solarized by Ethan Schoonover (MIT), with softer tones for Paddock.",
+ "file": "paper.json",
+ "tags": [
+  "light"
+ ]
+}

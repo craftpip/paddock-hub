@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Effects: Paddock docs</title>
+<meta name="description" content="An effect is a still pattern over the terminal, in a small text file.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Effects: Paddock docs"><meta property="og:description" content="An effect is a still pattern over the terminal, in a small text file."><meta property="og:url" content="https://hub.paddock.prrr.in/docs/effects/">
+<link rel="icon" href="../../img/icon.png">
+<link rel="alternate" type="text/plain" href="index.txt">
+<link rel="preload" href="../../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/window.css"><link rel="stylesheet" href="../../css/hub.css"><link rel="stylesheet" href="../../css/docs.css">
+<script src="../../js/shade.js"></script>
+</head>
+<body>
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../../"><img src="../../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../../themes/">Themes</a><a href="../../bubbles/">Bubbles</a><a href="../../effects/">Effects</a><a href="../../plugins/">Plugins</a><a href="../../make/">Make</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Effects</h1><p class="lead">An effect is a still pattern over the terminal, in a small text file.</p></div></div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../../docs/">docs</a> and the listing itself, <a href="../../index.json">index.json</a>, can be read.</p></noscript>
+<div class="in docs"><nav class="docNav" aria-label="Docs"><ul><li><a href="../../docs/">Overview</a></li><li><a href="../../docs/start/">Using Paddock</a></li><li><a href="../../docs/agents/">Working with agents</a></li><li><a href="../../docs/themes/">Themes</a></li><li><a href="../../docs/effects/" aria-current="page">Effects</a></li><li><a href="../../docs/bubbles/">Bubbles</a></li><li><a href="../../docs/plugins/">Plugins</a></li><li><a href="../../docs/sharing/">Sharing on the Hub</a></li><li><a href="../../docs/safe/">Running it safely</a></li><li><a href="../../docs/new/">What’s new</a></li></ul></nav><article>
+<p>An effect has no code and no CSS. It is up to six layers, and each is a pattern in one colour. How strong it looks, the user chooses in <strong>Settings</strong>, <strong>Look</strong>, <strong>Effects</strong>, with <strong>Strength</strong>.</p>
+<h2 id="the-file">The file</h2>
+<pre tabindex="0"><code>{ &#34;effect&#34;: 1, &#34;layers&#34;: [
+  { &#34;colour&#34;: &#34;accent&#34;, &#34;alpha&#34;: 0.08, &#34;pattern&#34;: &#34;lines&#34;, &#34;size&#34;: 4, &#34;width&#34;: 1, &#34;angle&#34;: 0 }
+] }</code></pre>
+<div class="table" tabindex="0"><table><thead><tr><th>Name</th><th>What it can be</th></tr></thead><tbody><tr><td><code>colour</code></td><td>One of the theme’s page colours, such as <code>accent</code> or <code>text</code>, or <code>#rrggbb</code>. With a name it fits every theme</td></tr><tr><td><code>alpha</code></td><td>How solid: 0 to 0.5</td></tr><tr><td><code>pattern</code></td><td><code>fill</code> (all of it), <code>lines</code>, <code>grid</code> or <code>dots</code></td></tr><tr><td><code>size</code></td><td>From one line or dot to the next: 2 to 200 pixels. Not needed for <code>fill</code></td></tr><tr><td><code>width</code></td><td>How thick a line is, or how wide a dot: 0.5 to 20 pixels. Not needed for <code>fill</code></td></tr><tr><td><code>angle</code></td><td>0 to 180 degrees. At 0 the lines lie flat. May be left out</td></tr></tbody></table></div>
+<p>The first layer is at the bottom.</p>
+<h2 id="make-it-pleasant">Make it pleasant</h2>
+<ul><li>The text has to stay easy to read. Stay below an <code>alpha</code> of 0.15 for patterns that lie over every line.</li><li>Try it in a dark and in a light theme.</li><li>Effects that move, or that fit the letters of the font, can’t be made this way yet. The ones Paddock brings along are part of Paddock.</li></ul>
+<p>Next: <a href="../sharing/">share it on the Hub</a>.</p>
+<p class="pager"><a href="../../docs/themes/">← Themes</a><a href="../../docs/bubbles/">Bubbles →</a></p><p class="note"><a href="index.txt">This page as plain text</a></p></article></div>
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../../js/page.js"></script>
+</body>
+</html>

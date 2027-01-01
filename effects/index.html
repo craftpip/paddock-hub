@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Effects for Paddock</title>
+<meta name="description" content="A still pattern over the terminal. How strong it is, you choose in Paddock.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Effects for Paddock"><meta property="og:description" content="A still pattern over the terminal. How strong it is, you choose in Paddock."><meta property="og:url" content="https://hub.paddock.prrr.in/effects/">
+<link rel="icon" href="../img/icon.png">
+<link rel="preload" href="../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/window.css"><link rel="stylesheet" href="../css/hub.css">
+<script src="../js/shade.js"></script>
+</head>
+<body data-type="effect">
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../"><img src="../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../themes/">Themes</a><a href="../bubbles/">Bubbles</a><a href="../effects/" aria-current="page">Effects</a><a href="../plugins/">Plugins</a><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Effects</h1><p class="lead">A still pattern over the terminal. How strong it is, you choose in Paddock.</p></div>
+</div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../docs/">docs</a> and the listing itself, <a href="../index.json">index.json</a>, can be read.</p></noscript>
+
+<div class="in"><form class="tools" role="search"><input type="search" id="q" placeholder="Search effects" aria-label="Search effects" autocomplete="off" spellcheck="false"><select id="sort" aria-label="Order"><option value="new">Newest first</option><option value="name">By name</option></select><a class="btn" href="../docs/effects/">How to make one</a></form>
+<div class="tagRow" id="tags" role="group" aria-label="Tags" hidden></div><p id="found" role="status"></p><div class="grid wide" id="grid"></div></div>
+
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../js/page.js"></script><script type="module" src="../js/browse.js"></script>
+</body>
+</html>

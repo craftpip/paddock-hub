@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "effect",
+ "id": "dot-matrix",
+ "name": "Dot matrix",
+ "about": "A fine dark grid that makes dots of the letters.",
+ "file": "dot-matrix.json",
+ "tags": [
+  "calm"
+ ]
+}

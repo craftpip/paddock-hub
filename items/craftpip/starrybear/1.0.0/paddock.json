@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "starrybear",
+ "name": "Starry Bear",
+ "about": "A dark theme that comes with Paddock.",
+ "file": "starrybear.json",
+ "tags": [
+  "dark",
+  "original"
+ ]
+}

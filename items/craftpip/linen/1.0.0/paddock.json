@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "linen",
+ "name": "Linen",
+ "about": "A light theme that comes with Paddock.",
+ "file": "linen.json",
+ "tags": [
+  "light",
+  "original"
+ ]
+}

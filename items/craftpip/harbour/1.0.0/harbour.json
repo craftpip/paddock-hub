@@ -1,0 +1,36 @@
+{
+ "theme": 1,
+ "kind": "dark",
+ "page": {
+  "bg": "#101c26",
+  "side": "#0c161f",
+  "bar": "#15242f",
+  "raise": "#1d3040",
+  "line": "#2a4257",
+  "text": "#dce7ec",
+  "soft": "#b2c4ce",
+  "muted": "#8aa1ae",
+  "accent": "#e9a66b",
+  "good": "#86c5a0",
+  "warn": "#e8cf86",
+  "bad": "#ec8f82"
+ },
+ "term": {
+  "black": "#2a4050",
+  "red": "#ec8f82",
+  "green": "#86c5a0",
+  "yellow": "#e8cf86",
+  "blue": "#7fb4dc",
+  "magenta": "#c6a3d8",
+  "cyan": "#7cc8cc",
+  "white": "#d3dfe5",
+  "brightBlack": "#6d8797",
+  "brightRed": "#f4ab9f",
+  "brightGreen": "#a2d6b8",
+  "brightYellow": "#f1dea6",
+  "brightBlue": "#9fc8e7",
+  "brightMagenta": "#d8bde5",
+  "brightCyan": "#9ddadc",
+  "brightWhite": "#f0f6f8"
+ }
+}

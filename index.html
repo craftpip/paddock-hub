@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Paddock Hub: themes, bubbles, effects and plugins for Paddock</title>
+<meta name="description" content="A free place to find and share themes, voice bubbles, terminal effects and plugins for Paddock.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Paddock Hub: themes, bubbles, effects and plugins for Paddock"><meta property="og:description" content="A free place to find and share themes, voice bubbles, terminal effects and plugins for Paddock."><meta property="og:url" content="https://hub.paddock.prrr.in/">
+<link rel="icon" href="./img/icon.png">
+<link rel="preload" href="./font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/window.css"><link rel="stylesheet" href="./css/hub.css">
+<script src="./js/shade.js"></script>
+</head>
+<body>
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="./"><img src="./img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="./themes/">Themes</a><a href="./bubbles/">Bubbles</a><a href="./effects/">Effects</a><a href="./plugins/">Plugins</a><a href="./make/">Make</a><a href="./docs/">Docs</a><a href="./publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Make Paddock yours</h1><p class="lead">Themes, voice bubbles, terminal effects and plugins that people share. Each one is looked at by a person before it is listed, and all of them are free.</p>
+<form class="find" role="search"><input type="search" id="q" name="q" placeholder="Search everything" aria-label="Search everything" autocomplete="off" spellcheck="false"></form></div>
+</div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="./docs/">docs</a> and the listing itself, <a href="./index.json">index.json</a>, can be read.</p></noscript>
+
+<div class="in" id="results" hidden><p id="found" role="status" style="padding-top:26px"></p><div class="grid" id="hits"></div></div>
+<div class="in" id="sections">
+<section class="sec"><div class="secHead"><div><h2>Themes</h2><p>The colours of the page and the terminal.</p></div><a class="btn" id="themeMore" href="./themes/">All themes</a></div><div class="grid" id="themes"></div></section>
+<section class="sec"><div class="secHead"><div><h2>Bubbles</h2><p>What you look at while you talk with an agent. They move with the voice and with the phone.</p></div><a class="btn" id="bubbleMore" href="./bubbles/">All bubbles</a></div><div class="grid wide" id="bubbles"></div></section>
+<section class="sec"><div class="secHead"><div><h2>Effects</h2><p>A still pattern over the terminal.</p></div><a class="btn" id="effectMore" href="./effects/">All effects</a></div><div class="grid wide" id="effects"></div></section>
+<section class="sec"><div class="secHead"><div><h2>Plugins</h2><p>They add something to Paddock. Each one says what it asks for before you add it.</p></div><a class="btn" id="pluginMore" href="./plugins/">All plugins</a></div><div class="grid wide" id="plugins"></div></section>
+<section class="sec"><h2>Make your own</h2><div class="two">
+<div class="panel"><h3>Theme maker</h3><p>Pick 28 colours and see Paddock in them as you go. It tells you when something is hard to read.</p><a class="btn" href="./make/theme/">Make a theme</a></div>
+<div class="panel"><h3>Bubble maker</h3><p>Put shapes together and let them move with the voice, the phone and the time.</p><a class="btn" href="./make/bubble/">Make a bubble</a></div></div></section>
+<section class="sec"><h2>Sponsors</h2><div class="sponsors" id="sponsors"><p class="note">There are no sponsors yet. Their logos will be here. Sponsors pay for the reviews, and get no better place in the lists and no easier review.</p></div><div class="btns"><a class="btn main" data-support hidden>Support Paddock</a></div></section>
+</div>
+
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="./docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="./js/page.js"></script><script type="module" src="./js/home.js"></script>
+</body>
+</html>

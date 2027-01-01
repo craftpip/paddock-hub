@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "nightowl",
+ "name": "Night Owl",
+ "about": "Based on Night Owl by Sarah Drasner (MIT), with softer tones for Paddock.",
+ "file": "nightowl.json",
+ "tags": [
+  "dark"
+ ]
+}

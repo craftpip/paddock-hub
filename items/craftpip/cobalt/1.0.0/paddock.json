@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "cobalt",
+ "name": "Cobalt",
+ "about": "Based on Cobalt2 by Wes Bos (MIT), with softer tones for Paddock.",
+ "file": "cobalt.json",
+ "tags": [
+  "dark"
+ ]
+}

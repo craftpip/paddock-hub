@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "midnight",
+ "name": "Midnight",
+ "about": "A dark theme that comes with Paddock.",
+ "file": "midnight.json",
+ "tags": [
+  "dark",
+  "original"
+ ]
+}

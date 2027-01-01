@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "mocha",
+ "name": "Catppuccin Mocha",
+ "about": "Based on Catppuccin by Catppuccin (MIT), with softer tones for Paddock.",
+ "file": "mocha.json",
+ "tags": [
+  "dark"
+ ]
+}

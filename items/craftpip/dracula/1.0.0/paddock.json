@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "dracula",
+ "name": "Dracula",
+ "about": "Based on Dracula by Zeno Rocha and the Dracula team (MIT), with softer tones for Paddock.",
+ "file": "dracula.json",
+ "tags": [
+  "dark"
+ ]
+}

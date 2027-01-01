@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "fairyfloss",
+ "name": "Fairy Floss",
+ "about": "Based on Fairy Floss by Amy Wibowo (MIT), with softer tones for Paddock.",
+ "file": "fairyfloss.json",
+ "tags": [
+  "dark"
+ ]
+}

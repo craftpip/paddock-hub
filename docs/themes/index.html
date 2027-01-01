@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Themes: Paddock docs</title>
+<meta name="description" content="A theme is a file with 28 colours. How to make one, and what it has to reach.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Themes: Paddock docs"><meta property="og:description" content="A theme is a file with 28 colours. How to make one, and what it has to reach."><meta property="og:url" content="https://hub.paddock.prrr.in/docs/themes/">
+<link rel="icon" href="../../img/icon.png">
+<link rel="alternate" type="text/plain" href="index.txt">
+<link rel="preload" href="../../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/window.css"><link rel="stylesheet" href="../../css/hub.css"><link rel="stylesheet" href="../../css/docs.css">
+<script src="../../js/shade.js"></script>
+</head>
+<body>
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../../"><img src="../../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../../themes/">Themes</a><a href="../../bubbles/">Bubbles</a><a href="../../effects/">Effects</a><a href="../../plugins/">Plugins</a><a href="../../make/">Make</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Themes</h1><p class="lead">A theme is a file with 28 colours. How to make one, and what it has to reach.</p></div></div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../../docs/">docs</a> and the listing itself, <a href="../../index.json">index.json</a>, can be read.</p></noscript>
+<div class="in docs"><nav class="docNav" aria-label="Docs"><ul><li><a href="../../docs/">Overview</a></li><li><a href="../../docs/start/">Using Paddock</a></li><li><a href="../../docs/agents/">Working with agents</a></li><li><a href="../../docs/themes/" aria-current="page">Themes</a></li><li><a href="../../docs/effects/">Effects</a></li><li><a href="../../docs/bubbles/">Bubbles</a></li><li><a href="../../docs/plugins/">Plugins</a></li><li><a href="../../docs/sharing/">Sharing on the Hub</a></li><li><a href="../../docs/safe/">Running it safely</a></li><li><a href="../../docs/new/">What’s new</a></li></ul></nav><article>
+<p>The quickest way is the <a href="../../make/theme/">theme maker</a>. It shows Paddock in your colours, checks them as you go, and gives you the finished folder.</p>
+<h2 id="the-file">The file</h2>
+<pre tabindex="0"><code>{ &#34;theme&#34;: 1, &#34;kind&#34;: &#34;dark&#34;,
+  &#34;page&#34;: { &#34;bg&#34;: &#34;#101c26&#34;, &#34;side&#34;: &#34;#0c161f&#34;, &#34;bar&#34;: &#34;#15242f&#34;, &#34;raise&#34;: &#34;#1d3040&#34;, &#34;line&#34;: &#34;#2a4257&#34;, &#34;text&#34;: &#34;#dce7ec&#34;, &#34;soft&#34;: &#34;#b2c4ce&#34;, &#34;muted&#34;: &#34;#8aa1ae&#34;,
+    &#34;accent&#34;: &#34;#e9a66b&#34;, &#34;good&#34;: &#34;#86c5a0&#34;, &#34;warn&#34;: &#34;#e8cf86&#34;, &#34;bad&#34;: &#34;#ec8f82&#34; },
+  &#34;term&#34;: { &#34;black&#34;: &#34;#2a4050&#34;, &#34;red&#34;: &#34;#ec8f82&#34;, &#34;green&#34;: &#34;#86c5a0&#34;, &#34;yellow&#34;: &#34;#e8cf86&#34;, &#34;blue&#34;: &#34;#7fb4dc&#34;, &#34;magenta&#34;: &#34;#c6a3d8&#34;, &#34;cyan&#34;: &#34;#7cc8cc&#34;, &#34;white&#34;: &#34;#d3dfe5&#34;,
+    &#34;brightBlack&#34;: &#34;#6d8797&#34;, &#34;brightRed&#34;: &#34;#f4ab9f&#34;, &#34;brightGreen&#34;: &#34;#a2d6b8&#34;, &#34;brightYellow&#34;: &#34;#f1dea6&#34;, &#34;brightBlue&#34;: &#34;#9fc8e7&#34;, &#34;brightMagenta&#34;: &#34;#d8bde5&#34;, &#34;brightCyan&#34;: &#34;#9ddadc&#34;, &#34;brightWhite&#34;: &#34;#f0f6f8&#34; } }</code></pre>
+<p><code>kind</code> is <code>dark</code> or <code>light</code>. All 28 colours have to be there, each as <code>#rrggbb</code>, and nothing else.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Page colour</th><th>Where you see it</th></tr></thead><tbody><tr><td><code>bg</code></td><td>The page and the terminal</td></tr><tr><td><code>side</code></td><td>The sidebar and the row of tabs</td></tr><tr><td><code>bar</code></td><td>Menus and bars</td></tr><tr><td><code>raise</code></td><td>Buttons, and what is picked</td></tr><tr><td><code>line</code></td><td>Lines between parts</td></tr><tr><td><code>text</code>, <code>soft</code>, <code>muted</code></td><td>The text, quieter text, and the quietest</td></tr><tr><td><code>accent</code></td><td>The colour that stands out</td></tr><tr><td><code>good</code>, <code>warn</code>, <code>bad</code></td><td>Went well, needs a look, went wrong</td></tr></tbody></table></div>
+<p>The 16 colours under <code>term</code> are the ones programs in a terminal pick from.</p>
+<h2 id="what-is-checked">What is checked</h2>
+<p>The numbers are contrast, as in the web’s own rules (WCAG): 1:1 is the same colour, 21:1 is black on white.</p>
+<ul><li><code>text</code> is at least 7:1 on <code>bg</code>, and 4.5:1 on <code>side</code>, <code>bar</code> and <code>raise</code></li><li><code>soft</code>, <code>muted</code>, <code>accent</code>, <code>good</code>, <code>warn</code> and <code>bad</code> are at least 4.5:1 on <code>bg</code>, and 3:1 on <code>side</code>, <code>bar</code> and <code>raise</code></li><li><code>red</code> to <code>cyan</code> are at least 4.5:1 on <code>bg</code>, their bright ones 3:1, <code>white</code> and <code>brightBlack</code> 2.5:1</li><li>Red and green can be told apart, and so can any two of the six: at least 0.05 and 0.04 in the OKLab colour space</li><li>A dark theme has a dark background, a light one a light background</li><li>It isn’t nearly the same as one that is on the Hub already</li></ul>
+<p>A colour that fails is named, and for contrast you get one that would pass.</p>
+<h2 id="for-people">For people</h2>
+<p>Publish your own work. Is it based on somebody else’s? Then say so in <code>about</code>, and check that the licence allows it. Don’t name a theme as if a company had made it.</p>
+<p>Next: <a href="../sharing/">share it on the Hub</a>.</p>
+<p class="pager"><a href="../../docs/agents/">← Working with agents</a><a href="../../docs/effects/">Effects →</a></p><p class="note"><a href="index.txt">This page as plain text</a></p></article></div>
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../../js/page.js"></script>
+</body>
+</html>

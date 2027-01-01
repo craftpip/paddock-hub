@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "synthwave",
+ "name": "Synthwave",
+ "about": "Based on SynthWave ’84 by Robb Owen (MIT), with softer tones for Paddock.",
+ "file": "synthwave.json",
+ "tags": [
+  "dark"
+ ]
+}

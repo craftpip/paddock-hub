@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "bubble",
+ "id": "water",
+ "name": "Water",
+ "about": "A glass ball that fills with water, higher the louder the voice is.",
+ "file": "water.json",
+ "tags": [
+  "water",
+  "calm"
+ ]
+}

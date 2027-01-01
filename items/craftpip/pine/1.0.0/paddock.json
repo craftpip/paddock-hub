@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "pine",
+ "name": "Pine cabin",
+ "about": "A dark theme that comes with Paddock.",
+ "file": "pine.json",
+ "tags": [
+  "dark",
+  "original"
+ ]
+}

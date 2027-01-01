@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "onedark",
+ "name": "One Dark",
+ "about": "Based on One Dark by GitHub, for Atom (MIT), with softer tones for Paddock.",
+ "file": "onedark.json",
+ "tags": [
+  "dark"
+ ]
+}

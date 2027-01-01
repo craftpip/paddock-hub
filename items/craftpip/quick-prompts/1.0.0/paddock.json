@@ -1,0 +1,19 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "plugin",
+ "id": "quick-prompts",
+ "name": "Quick prompts",
+ "about": "Your own prompts, one tap away. They go to the tab in front.",
+ "file": "quick-prompts.js",
+ "screenshots": [
+  "screenshot.webp"
+ ],
+ "tags": [
+  "starter"
+ ],
+ "why": {
+  "type": "It sends the prompt you tap to the tab in front."
+ }
+}

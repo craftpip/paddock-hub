@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "everforest",
+ "name": "Everforest",
+ "about": "Based on Everforest by sainnhe (MIT), with softer tones for Paddock.",
+ "file": "everforest.json",
+ "tags": [
+  "dark"
+ ]
+}

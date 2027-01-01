@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "mermaid",
+ "name": "Mermaid Lagoon",
+ "about": "A dark theme that comes with Paddock.",
+ "file": "mermaid.json",
+ "tags": [
+  "dark",
+  "original"
+ ]
+}

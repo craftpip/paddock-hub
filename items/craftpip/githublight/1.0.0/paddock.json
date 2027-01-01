@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "githublight",
+ "name": "GitHub Light",
+ "about": "Based on GitHub’s themes by GitHub (MIT), with softer tones for Paddock.",
+ "file": "githublight.json",
+ "tags": [
+  "light"
+ ]
+}

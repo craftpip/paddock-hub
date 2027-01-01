@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "effect",
+ "id": "warm",
+ "name": "Warm",
+ "about": "A thin amber veil over the terminal.",
+ "file": "warm.json",
+ "tags": [
+  "calm"
+ ]
+}

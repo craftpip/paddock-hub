@@ -1,0 +1,21 @@
+# Paddock
+
+> Terminals on all your devices, as tabs in one web page, made for coding agents. Paddock Hub is where people share themes, effects, bubbles and plugins for it.
+
+## Docs, as plain text
+
+- [Using Paddock](https://hub.paddock.prrr.in/docs/start/index.txt): Install Paddock, add your devices, and find your way around.
+- [Working with agents](https://hub.paddock.prrr.in/docs/agents/index.txt): Agents in Paddock can find each other, share a task list, open other agents and make pages for you.
+- [Themes](https://hub.paddock.prrr.in/docs/themes/index.txt): A theme is a file with 28 colours. How to make one, and what it has to reach.
+- [Effects](https://hub.paddock.prrr.in/docs/effects/index.txt): An effect is a still pattern over the terminal, in a small text file.
+- [Bubbles](https://hub.paddock.prrr.in/docs/bubbles/index.txt): The voice bubble as a file: flat shapes, and how they move with the voice, the phone and the time.
+- [Plugins](https://hub.paddock.prrr.in/docs/plugins/index.txt): Everything a plugin can do: the header, permissions, scripts, storage, notifications and limits.
+- [Sharing on the Hub](https://hub.paddock.prrr.in/docs/sharing/index.txt): The folder of an item, paddock.json, trying it in Paddock, and publishing it.
+- [Running it safely](https://hub.paddock.prrr.in/docs/safe/index.txt): Who can sign in, what plugins and agents can do, and how the Hub is protected.
+- [What’s new](https://hub.paddock.prrr.in/docs/new/index.txt): The changes in Paddock, the latest first.
+- [All of it in one file](https://hub.paddock.prrr.in/docs/all.txt)
+
+## The listing
+
+- [index.json](https://hub.paddock.prrr.in/index.json): every item on the Hub, signed
+- [The format](https://hub.paddock.prrr.in/FORMAT.md)

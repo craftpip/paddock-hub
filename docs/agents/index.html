@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Working with agents: Paddock docs</title>
+<meta name="description" content="Agents in Paddock can find each other, share a task list, open other agents and make pages for you.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Working with agents: Paddock docs"><meta property="og:description" content="Agents in Paddock can find each other, share a task list, open other agents and make pages for you."><meta property="og:url" content="https://hub.paddock.prrr.in/docs/agents/">
+<link rel="icon" href="../../img/icon.png">
+<link rel="alternate" type="text/plain" href="index.txt">
+<link rel="preload" href="../../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/window.css"><link rel="stylesheet" href="../../css/hub.css"><link rel="stylesheet" href="../../css/docs.css">
+<script src="../../js/shade.js"></script>
+</head>
+<body>
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../../"><img src="../../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../../themes/">Themes</a><a href="../../bubbles/">Bubbles</a><a href="../../effects/">Effects</a><a href="../../plugins/">Plugins</a><a href="../../make/">Make</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Working with agents</h1><p class="lead">Agents in Paddock can find each other, share a task list, open other agents and make pages for you.</p></div></div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../../docs/">docs</a> and the listing itself, <a href="../../index.json">index.json</a>, can be read.</p></noscript>
+<div class="in docs"><nav class="docNav" aria-label="Docs"><ul><li><a href="../../docs/">Overview</a></li><li><a href="../../docs/start/">Using Paddock</a></li><li><a href="../../docs/agents/" aria-current="page">Working with agents</a></li><li><a href="../../docs/themes/">Themes</a></li><li><a href="../../docs/effects/">Effects</a></li><li><a href="../../docs/bubbles/">Bubbles</a></li><li><a href="../../docs/plugins/">Plugins</a></li><li><a href="../../docs/sharing/">Sharing on the Hub</a></li><li><a href="../../docs/safe/">Running it safely</a></li><li><a href="../../docs/new/">What’s new</a></li></ul></nav><article><details class="more onPage"><summary>On this page</summary><ul><li><a href="#connect-them">Connect them</a></li><li><a href="#what-they-can-do-then">What they can do then</a></li><li><a href="#child-tabs">Child tabs</a></li><li><a href="#tasks">Tasks</a></li><li><a href="#artifacts">Artifacts</a></li><li><a href="#what-they-may-do">What they may do</a></li></ul></details>
+<p>Paddock is also an MCP server. An agent that is connected to it gets tools for working with the other tabs. MCP is the way coding agents reach tools outside themselves.</p>
+<h2 id="connect-them">Connect them</h2>
+<ol><li>On the machine Paddock runs on, put a key in <code>~/.config/paddock/env</code>, and restart Paddock. Without a key this is off.</li></ol>
+<pre tabindex="0"><code>(umask 077; echo &#34;PADDOCK_MCP_KEY=$(openssl rand -hex 32)&#34; &#62;&#62; ~/.config/paddock/env)
+systemctl --user restart paddock</code></pre>
+<ol start="2"><li>Open <strong>Settings</strong>, <strong>MCP</strong>, <strong>Servers</strong>. Tap a device and press <strong>Dock</strong> for one agent, or <strong>Dock all agents</strong>. <strong>Dock on all devices</strong> does everything at once.</li><li>Start the agents that are open again, so that they see it.</li></ol>
+<p>Docking gives an agent Paddock’s tools and a short text on how to use them. <strong>Undock</strong> takes both back. It works for Claude, Codex, opencode, Gemini, Antigravity and Hermes.</p>
+<p>The key lets whoever has it run anything on your devices. Keep it like a password.</p>
+<h2 id="what-they-can-do-then">What they can do then</h2>
+<div class="table" tabindex="0"><table><thead><tr><th>Tools</th><th>What for</th></tr></thead><tbody><tr><td><code>list_tabs</code>, <code>send_message</code>, <code>read_messages</code></td><td>See who is in the other tabs and what they work on, and message them. A message is typed in the other tab, so you can follow it and join in</td></tr><tr><td><code>list_devices</code>, <code>open_agent</code>, <code>wait</code>, <code>read_tab</code>, <code>send</code>, <code>read_file</code>, <code>close_tab</code></td><td>Open other agents on any device, give them work and read the result</td></tr><tr><td><code>attach_tab</code>, <code>detach_tab</code></td><td>Give a tab to an agent as its child, or make a child your own</td></tr><tr><td><code>create_tasks</code>, <code>update_tasks</code>, <code>list_tasks</code></td><td>Keep the task list of the project</td></tr><tr><td><code>publish_version</code>, <code>publish_files</code>, <code>edit_version</code>, <code>read_artifact</code>, <code>get_artifact</code>, <code>list_artifacts</code>, <code>list_files</code></td><td>Make pages for you, called artifacts</td></tr><tr><td><code>set_tab_title</code>, <code>notify</code>, <code>ask_plugin</code></td><td>Name their tab, send you a notification, ask one of your plugins</td></tr></tbody></table></div>
+<p>You don’t have to name a tool. Say what you want, for example: “Ask the agent in the api tab which port it uses”, or “Have Codex review this on my desktop while you write the tests”.</p>
+<h2 id="child-tabs">Child tabs</h2>
+<p>An agent that opens another gets it as a child tab. The child sits after the tab that opened it, reports back once when it is done, and closes a minute later. Right-click it and choose <strong>Detach</strong> to keep it as your own. A child of Claude, Codex or Antigravity that is closed isn’t gone: a message from its parent opens it again, with its conversation.</p>
+<h2 id="tasks">Tasks</h2>
+<p>Agents of one project share one list. You see it under <strong>Tasks</strong> in the panel at the right: to do, in progress and done. A done task waits until you have looked at it and tick it off.</p>
+<h2 id="artifacts">Artifacts</h2>
+<p>A report, a chart or a small app is easier to look at as a page than in a terminal. An agent publishes it, and you find it under <strong>Artifacts</strong> in the side panel. Each version is kept. Artifacts run closed off: they can’t reach Paddock, your sign-in or your devices.</p>
+<h2 id="what-they-may-do">What they may do</h2>
+<p><strong>Settings</strong>, <strong>MCP</strong>, <strong>Permissions</strong> has it for all agents at once: whether they may read, message, attach, type in and close the tabs you opened, and whether they may open tabs, read files, publish artifacts and send notifications. Typing in your tabs and closing them are off until you turn them on.</p>
+<p>These cover Paddock’s own tools only. An agent with a shell can do whatever its own permissions allow.</p>
+<p class="pager"><a href="../../docs/start/">← Using Paddock</a><a href="../../docs/themes/">Themes →</a></p><p class="note"><a href="index.txt">This page as plain text</a></p></article></div>
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../../js/page.js"></script>
+</body>
+</html>

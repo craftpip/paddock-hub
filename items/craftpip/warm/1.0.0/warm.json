@@ -1,0 +1,10 @@
+{
+ "effect": 1,
+ "layers": [
+  {
+   "colour": "#ffb45c",
+   "alpha": 0.035,
+   "pattern": "fill"
+  }
+ ]
+}

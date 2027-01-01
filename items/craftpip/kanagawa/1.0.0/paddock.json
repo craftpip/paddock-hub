@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "kanagawa",
+ "name": "Kanagawa",
+ "about": "Based on Kanagawa by Tommaso Laurenzi (MIT), with softer tones for Paddock.",
+ "file": "kanagawa.json",
+ "tags": [
+  "dark"
+ ]
+}

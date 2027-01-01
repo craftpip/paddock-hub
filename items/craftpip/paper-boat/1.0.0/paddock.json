@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "bubble",
+ "id": "paper-boat",
+ "name": "Paper boat",
+ "about": "A folded paper boat that rides the waves of the voice. Look into it from above.",
+ "file": "paper-boat.json",
+ "tags": [
+  "water",
+  "paper"
+ ]
+}

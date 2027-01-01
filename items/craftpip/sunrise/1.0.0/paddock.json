@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "bubble",
+ "id": "sunrise",
+ "name": "Sunrise",
+ "about": "The sun comes up behind the hills when somebody speaks.",
+ "file": "sunrise.json",
+ "tags": [
+  "sun",
+  "hills"
+ ]
+}

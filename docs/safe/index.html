@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Running it safely: Paddock docs</title>
+<meta name="description" content="Who can sign in, what plugins and agents can do, and how the Hub is protected.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Running it safely: Paddock docs"><meta property="og:description" content="Who can sign in, what plugins and agents can do, and how the Hub is protected."><meta property="og:url" content="https://hub.paddock.prrr.in/docs/safe/">
+<link rel="icon" href="../../img/icon.png">
+<link rel="alternate" type="text/plain" href="index.txt">
+<link rel="preload" href="../../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/window.css"><link rel="stylesheet" href="../../css/hub.css"><link rel="stylesheet" href="../../css/docs.css">
+<script src="../../js/shade.js"></script>
+</head>
+<body>
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../../"><img src="../../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../../themes/">Themes</a><a href="../../bubbles/">Bubbles</a><a href="../../effects/">Effects</a><a href="../../plugins/">Plugins</a><a href="../../make/">Make</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Running it safely</h1><p class="lead">Who can sign in, what plugins and agents can do, and how the Hub is protected.</p></div></div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../../docs/">docs</a> and the listing itself, <a href="../../index.json">index.json</a>, can be read.</p></noscript>
+<div class="in docs"><nav class="docNav" aria-label="Docs"><ul><li><a href="../../docs/">Overview</a></li><li><a href="../../docs/start/">Using Paddock</a></li><li><a href="../../docs/agents/">Working with agents</a></li><li><a href="../../docs/themes/">Themes</a></li><li><a href="../../docs/effects/">Effects</a></li><li><a href="../../docs/bubbles/">Bubbles</a></li><li><a href="../../docs/plugins/">Plugins</a></li><li><a href="../../docs/sharing/">Sharing on the Hub</a></li><li><a href="../../docs/safe/" aria-current="page">Running it safely</a></li><li><a href="../../docs/new/">What’s new</a></li></ul></nav><article><details class="more onPage"><summary>On this page</summary><ul><li><a href="#keep-others-out">Keep others out</a></li><li><a href="#agents">Agents</a></li><li><a href="#themes-effects-and-bubbles">Themes, effects and bubbles</a></li><li><a href="#plugins">Plugins</a></li><li><a href="#the-hub">The Hub</a></li></ul></details>
+<p><strong>Anyone who can sign in to your Paddock controls every device in it. Don’t put it on the internet.</strong></p>
+<h2 id="keep-others-out">Keep others out</h2>
+<ul><li>Paddock answers addresses in your home network and VPN only. It refuses requests that came through a reverse proxy.</li><li>To reach it from outside, use a VPN such as WireGuard.</li><li>Use a long password. Wrong tries are limited. Change it in <strong>Settings</strong>, <strong>General</strong>, <strong>Paddock</strong>. A new one signs out every browser that used the old one.</li><li>Plain <code>http</code> can be read by others in the same network. Paddock also serves <code>https</code>, on port 8311, with a certificate of its own. Until your device trusts that, its browser warns you once.</li><li>The key for agents, <code>PADDOCK_MCP_KEY</code>, is as strong as the password. Keep it in <code>~/.config/paddock/env</code> and nowhere else.</li></ul>
+<h2 id="agents">Agents</h2>
+<ul><li>An agent can do what its own permissions allow. <strong>Full permissions</strong> lets it act without asking: use that only where you can afford a mistake.</li><li><strong>Settings</strong>, <strong>MCP</strong>, <strong>Permissions</strong> decides what agents may do with other tabs.</li><li>What an agent reads on a web page or in a repo may hold instructions meant for it. Look at what it is about to do before you say yes.</li></ul>
+<h2 id="themes-effects-and-bubbles">Themes, effects and bubbles</h2>
+<p>They are colours and shapes in a text file. They can’t run anything, whoever made them.</p>
+<h2 id="plugins">Plugins</h2>
+<p>A plugin is a program. It runs in a closed-off page, without access to Paddock’s own page, your sign-in or your home network. It can do only what you agreed to, and Paddock’s server checks each request.</p>
+<p>Look twice at these permissions, which Paddock shows in red:</p>
+<ul><li><strong>Run its scripts on devices you tick</strong>: a script can do there all that you can. You can read each script before you agree, and tick only the devices it needs.</li><li><strong>Open tabs, and read and type only in those</strong>: it can run any command there.</li><li><strong>Read your terminals</strong>: everything that is written in them, also what should stay secret.</li><li><strong>Type in your terminals</strong>: that can run any command on any of your devices.</li></ul>
+<p>A plugin that reads your terminals and also uses the internet could send away what it reads. Is there no good reason for both? Don’t add it. When an update asks for more, or changes a script, Paddock asks you again.</p>
+<h2 id="the-hub">The Hub</h2>
+<ul><li>A person looks at every item, and at every new version, before it is listed. A review lowers the risk. It doesn’t prove that a plugin is safe.</li><li>Each approved version is signed with a key that stays on the owner’s computer. Paddock holds the other half of the key, and installs from the Hub only when the signature and the sum of every file are right.</li><li>What you install from a folder or a GitHub address isn’t signed. Paddock says <strong>Not reviewed</strong>.</li><li>Something wrong with an item? Use <strong>Report this item</strong> on its page.</li></ul>
+<p class="pager"><a href="../../docs/sharing/">← Sharing on the Hub</a><a href="../../docs/new/">What’s new →</a></p><p class="note"><a href="index.txt">This page as plain text</a></p></article></div>
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../../js/page.js"></script>
+</body>
+</html>

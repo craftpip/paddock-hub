@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "honeybee",
+ "name": "Honey Bee",
+ "about": "A light theme that comes with Paddock.",
+ "file": "honeybee.json",
+ "tags": [
+  "light",
+  "original"
+ ]
+}

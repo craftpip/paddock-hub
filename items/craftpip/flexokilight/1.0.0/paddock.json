@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "flexokilight",
+ "name": "Flexoki Light",
+ "about": "Based on Flexoki by Steph Ango (MIT), with softer tones for Paddock.",
+ "file": "flexokilight.json",
+ "tags": [
+  "light"
+ ]
+}

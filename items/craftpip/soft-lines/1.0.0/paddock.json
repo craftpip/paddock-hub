@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "effect",
+ "id": "soft-lines",
+ "name": "Soft lines",
+ "about": "Fine dark lines, as on an old screen.",
+ "file": "soft-lines.json",
+ "tags": [
+  "calm"
+ ]
+}

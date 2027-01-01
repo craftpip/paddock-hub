@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "gruvbox",
+ "name": "Gruvbox",
+ "about": "Based on Gruvbox by Pavel Pertsev (MIT), with softer tones for Paddock.",
+ "file": "gruvbox.json",
+ "tags": [
+  "dark"
+ ]
+}

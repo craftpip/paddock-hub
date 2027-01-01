@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "matchanight",
+ "name": "Matcha Mochi",
+ "about": "A dark theme that comes with Paddock.",
+ "file": "matchanight.json",
+ "tags": [
+  "dark",
+  "original"
+ ]
+}

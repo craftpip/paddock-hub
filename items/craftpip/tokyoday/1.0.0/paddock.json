@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "tokyoday",
+ "name": "Tokyo Day",
+ "about": "Based on Tokyo Night by enkia (MIT), with softer tones for Paddock.",
+ "file": "tokyoday.json",
+ "tags": [
+  "light"
+ ]
+}

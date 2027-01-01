@@ -1,0 +1,14 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "cottonsky",
+ "name": "Cotton Candy Sky",
+ "about": "A light theme that comes with Paddock.",
+ "file": "cottonsky.json",
+ "tags": [
+  "light",
+  "original"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "oxocarbon",
+ "name": "Oxocarbon",
+ "about": "Based on Oxocarbon by Nyoom Engineering (MIT), with softer tones for Paddock.",
+ "file": "oxocarbon.json",
+ "tags": [
+  "dark"
+ ]
+}

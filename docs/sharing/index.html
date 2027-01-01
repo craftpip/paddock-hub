@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Sharing on the Hub: Paddock docs</title>
+<meta name="description" content="The folder of an item, paddock.json, trying it in Paddock, and publishing it.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Sharing on the Hub: Paddock docs"><meta property="og:description" content="The folder of an item, paddock.json, trying it in Paddock, and publishing it."><meta property="og:url" content="https://hub.paddock.prrr.in/docs/sharing/">
+<link rel="icon" href="../../img/icon.png">
+<link rel="alternate" type="text/plain" href="index.txt">
+<link rel="preload" href="../../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/window.css"><link rel="stylesheet" href="../../css/hub.css"><link rel="stylesheet" href="../../css/docs.css">
+<script src="../../js/shade.js"></script>
+</head>
+<body>
+<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../../"><img src="../../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../../themes/">Themes</a><a href="../../bubbles/">Bubbles</a><a href="../../effects/">Effects</a><a href="../../plugins/">Plugins</a><a href="../../make/">Make</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<div class="say"><h1>Sharing on the Hub</h1><p class="lead">The folder of an item, paddock.json, trying it in Paddock, and publishing it.</p></div></div></header>
+<main>
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../../docs/">docs</a> and the listing itself, <a href="../../index.json">index.json</a>, can be read.</p></noscript>
+<div class="in docs"><nav class="docNav" aria-label="Docs"><ul><li><a href="../../docs/">Overview</a></li><li><a href="../../docs/start/">Using Paddock</a></li><li><a href="../../docs/agents/">Working with agents</a></li><li><a href="../../docs/themes/">Themes</a></li><li><a href="../../docs/effects/">Effects</a></li><li><a href="../../docs/bubbles/">Bubbles</a></li><li><a href="../../docs/plugins/">Plugins</a></li><li><a href="../../docs/sharing/" aria-current="page">Sharing on the Hub</a></li><li><a href="../../docs/safe/">Running it safely</a></li><li><a href="../../docs/new/">What’s new</a></li></ul></nav><article><details class="more onPage"><summary>On this page</summary><ul><li><a href="#1-the-folder">1. The folder</a></li><li><a href="#2-try-it-in-paddock">2. Try it in Paddock</a></li><li><a href="#3-publish-it">3. Publish it</a></li><li><a href="#new-versions">New versions</a></li><li><a href="#what-gets-an-item-refused-or-taken-off">What gets an item refused, or taken off</a></li></ul></details>
+<p>Your work stays in your own GitHub repo. The Hub lists it after a person has looked at it, and keeps a copy of each version it approved.</p>
+<h2 id="1-the-folder">1. The folder</h2>
+<p>Put these in one folder, or in the top folder of a repo:</p>
+<ul><li>the item’s file: <code>.json</code> for a theme, an effect or a bubble, <code>.js</code> for a plugin</li><li><code>paddock.json</code>, which says what it is</li><li>pictures, if you want, and a <code>LICENSE</code></li></ul>
+<p>The <a href="../../make/theme/">theme maker</a> and the <a href="../../make/bubble/">bubble maker</a> give you a folder with the first two in it.</p>
+<pre tabindex="0"><code>{ &#34;paddock&#34;: 1, &#34;type&#34;: &#34;theme&#34;, &#34;id&#34;: &#34;harbour&#34;, &#34;name&#34;: &#34;Harbour&#34;, &#34;version&#34;: &#34;1.0.0&#34;,
+  &#34;about&#34;: &#34;Dark blue, with the orange of a harbour lamp.&#34;, &#34;file&#34;: &#34;harbour.json&#34;, &#34;licence&#34;: &#34;MIT&#34;, &#34;tags&#34;: [&#34;calm&#34;] }</code></pre>
+<div class="table" tabindex="0"><table><thead><tr><th>Name</th><th>What it is</th></tr></thead><tbody><tr><td><code>paddock</code></td><td>Always 1</td></tr><tr><td><code>type</code></td><td><code>theme</code>, <code>effect</code>, <code>bubble</code> or <code>plugin</code></td></tr><tr><td><code>id</code></td><td>2 to 40 small letters, digits and dashes. It never changes</td></tr><tr><td><code>name</code></td><td>Up to 40 letters</td></tr><tr><td><code>version</code></td><td>Three numbers, such as <code>1.2.3</code>. Each version you publish needs a new one</td></tr><tr><td><code>about</code></td><td>One line, up to 160 letters</td></tr><tr><td><code>file</code></td><td>The item’s file, 1 MB at most</td></tr><tr><td><code>licence</code></td><td>The short name of an open licence from the SPDX list, such as <code>MIT</code>, <code>Apache-2.0</code> or <code>CC-BY-4.0</code>. It has to allow others to share copies</td></tr><tr><td><code>icon</code></td><td>May be left out. PNG or WebP, 256 KB at most</td></tr><tr><td><code>screenshots</code></td><td>May be left out. Up to 6 PNG or WebP pictures, 1 MB each</td></tr><tr><td><code>tags</code></td><td>May be left out. Up to 5</td></tr><tr><td><code>needs</code></td><td>May be left out. The oldest Paddock version it works with, such as <code>0.1.0</code></td></tr><tr><td><code>why</code></td><td>Only for plugins that ask for something: one sentence for each permission</td></tr></tbody></table></div>
+<p>Any other name is refused. Paths stay inside the folder: no <code>..</code>, and no links.</p>
+<p>A plugin’s permissions are read from its own header, so you don’t write them here. Its <code>id</code> and <code>version</code> have to be the same in both places. For a plugin that uses the internet, <code>why</code> has one entry named <code>internet</code>, or one for each host:</p>
+<pre tabindex="0"><code>&#34;why&#34;: { &#34;type&#34;: &#34;It sends the prompt you tap to the tab in front.&#34;, &#34;internet&#34;: &#34;It reads the weather.&#34; }</code></pre>
+<h2 id="2-try-it-in-paddock">2. Try it in Paddock</h2>
+<p>Open <strong>Settings</strong>, <strong>Look</strong>, <strong>Paddock Hub</strong>, then <strong>Installed</strong>. Under <strong>Install your own</strong>, type the folder and choose the device it is on, then press <strong>Install</strong>. Paddock says <strong>Not reviewed</strong>, because nobody at the Hub has looked at it.</p>
+<p>After a change, open the item there and press <strong>Update</strong>. An item in a GitHub repo can be installed in the same place, by its address: <code>https://github.com/name/repo</code>, with <code>/tree/main/folder</code> behind it when it is in a folder.</p>
+<h2 id="3-publish-it">3. Publish it</h2>
+<ol><li>Put the folder in a public GitHub repo of your own.</li><li>Press <strong>Publish</strong> on the item in Paddock, or open the <a href="../../publish/">publish page</a>.</li><li>Sign in with GitHub and give the repo’s address. The rest is read from <code>paddock.json</code>.</li></ol>
+<p>The Hub checks that the repo is yours, and checks the files. Then it waits for a person. You see one of three states: <strong>In review</strong>, <strong>Published</strong>, or <strong>Needs a change</strong>, with the reason.</p>
+<p>Publishing isn’t open yet. The page says so until it is.</p>
+<h2 id="new-versions">New versions</h2>
+<p>Change your files, give <code>version</code> a higher number in <code>paddock.json</code> (and in the header of a plugin), and publish again. Each new version is looked at too. Paddock offers the update only after that.</p>
+<h2 id="what-gets-an-item-refused-or-taken-off">What gets an item refused, or taken off</h2>
+<ul><li>It does harm, hides what it does, or asks for more than it needs</li><li>It isn’t your own work, and doesn’t say so, or the licence doesn’t allow it</li><li>It pretends to come from a company</li><li>It doesn’t pass the checks</li></ul>
+<p>When something bad is found later, the Hub takes it off. Paddock then tells everybody who has it, and switches it off.</p>
+<p class="pager"><a href="../../docs/plugins/">← Plugins</a><a href="../../docs/safe/">Running it safely →</a></p><p class="note"><a href="index.txt">This page as plain text</a></p></article></div>
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../../js/page.js"></script>
+</body>
+</html>

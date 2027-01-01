@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "ayu",
+ "name": "Ayu",
+ "about": "Based on Ayu by Ike Ku (MIT), with softer tones for Paddock.",
+ "file": "ayu.json",
+ "tags": [
+  "dark"
+ ]
+}

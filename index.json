@@ -1,0 +1,2973 @@
+{
+ "hub": 1,
+ "updated": "2027-01-01T10:30:05Z",
+ "items": [
+  {
+   "key": "craftpip/aura",
+   "type": "theme",
+   "id": "aura",
+   "name": "Aura",
+   "version": "1.0.0",
+   "about": "Based on Aura by Dalton Menezes (MIT), with softer tones for Paddock.",
+   "file": "aura.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "aura.json",
+     "sha256": "c3d4b9c067491ae227bf052168f95788c0d7ad35067387e95f8c64ac18ca8ca1",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "62671b58f70dbf4f4d19d4d5625e283aa94c499c4c5ab0c7a249c6fdb55dc1da",
+     "size": 237
+    }
+   ],
+   "sig": "H0E+CS2ksUQgVOVBl4EprjytM6SrdbhIo310H6WbpJSgoNhQhV0tPH3YPvhmweIZNidATWf7XVo248b4taN1Bw=="
+  },
+  {
+   "key": "craftpip/ayu",
+   "type": "theme",
+   "id": "ayu",
+   "name": "Ayu",
+   "version": "1.0.0",
+   "about": "Based on Ayu by Ike Ku (MIT), with softer tones for Paddock.",
+   "file": "ayu.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "ayu.json",
+     "sha256": "37287ebf75da768a3f92fe972a522e67ee69e2974fe2c66de34b4eb0786c573a",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "b87200231a99e73f8191c0bd07207fe1e33a628cf9c5be14228e492aabd5e194",
+     "size": 225
+    }
+   ],
+   "sig": "RnxsY6sNvow4SlZCAVCPNXVsJUy+/0QzVmqni/+i+aMNoo8h1+cG/tJASdd1fyZt2vg9yprHWmcfeWye4dCaDg=="
+  },
+  {
+   "key": "craftpip/ayulight",
+   "type": "theme",
+   "id": "ayulight",
+   "name": "Ayu Light",
+   "version": "1.0.0",
+   "about": "Based on Ayu by Ike Ku (MIT), with softer tones for Paddock.",
+   "file": "ayulight.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "ayulight.json",
+     "sha256": "38163a20a42b845e4b59c716bb8790379feb34f11382cb19d27a718cee656a91",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "53947f5fb1ef7be85f90352aff0fe837b496bf80375c7f6867e88c84378158ed",
+     "size": 242
+    }
+   ],
+   "sig": "ECL0VWIUgJntDC8L7nvzbRN3WBO0u5xlLdjOKiMWUksjxGK98sSpJYC9H7snAq5VC9VdG0+BE3gvEYZhYEvoBw=="
+  },
+  {
+   "key": "craftpip/berrynight",
+   "type": "theme",
+   "id": "berrynight",
+   "name": "Strawberry Night",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "berrynight.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "berrynight.json",
+     "sha256": "a1d98a8b55b01cae14d443ec12bb540e4b5523ebd8a55d0e6549480d743765dd",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "003e80aeaa53f367e29b79f2ca5e816d61f7cdb44fec9963d46198fb2839c1a4",
+     "size": 243
+    }
+   ],
+   "sig": "iR55vMzLM/8o9kop2pdEV59Euk/Rqqxlu1nVrkgt+MntX18mER/dh5zY2cGmDkr+NtJxBX3V5j3qIQBnFEWaBg=="
+  },
+  {
+   "key": "craftpip/black",
+   "type": "theme",
+   "id": "black",
+   "name": "Full black",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "black.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "black.json",
+     "sha256": "8b9c914c00f4fc5952a42ddda663da36a2885faf5c31c38e027b1fc71179aa1e",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "f551e56a0924a10575bc288b43796639d8b0b3f91d528e25bf9ee1ce54aabf61",
+     "size": 227
+    }
+   ],
+   "sig": "ZSDlCmMcprbV+VpnPnCXmE/lBR3aDV0J6iOzfkh0b/4gDuv1BBSPIXYBFAuUocEBGnBHPppXyUQy2tEI5KwhCw=="
+  },
+  {
+   "key": "craftpip/blossom",
+   "type": "theme",
+   "id": "blossom",
+   "name": "Blossom",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "blossom.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "blossom.json",
+     "sha256": "ad4031a5ce3adc2468ece3e72045e4dd60f8192c8cdf1472f954b0b85275ee79",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "6d5aaebefa196866216ba07ad5ead0af312913624d8a7585829da8056a550214",
+     "size": 230
+    }
+   ],
+   "sig": "jumv7qxgalm/zWPcBTF3Mil17ZU58iLA9jcmV0AJ+aUNoqnpNqWdS7eAjKrXPP10ZEbm6tMg1pNZTLSsIY7kCw=="
+  },
+  {
+   "key": "craftpip/bunnycocoa",
+   "type": "theme",
+   "id": "bunnycocoa",
+   "name": "Bunny Cocoa",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "bunnycocoa.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "bunnycocoa.json",
+     "sha256": "9dfe937fe48361bcf4377d14f65d0dd7d91d01ae612e56187c036612e6c455c3",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "00e2c752c211038c0bcc8b45ba607fc4abe09445dbdfb3b32625a1199dd897e5",
+     "size": 238
+    }
+   ],
+   "sig": "L1RFF2zXTdl9UDe13YUJ1vFVuzmqQTTaJtgSIgQs1bIUtHPK/m7TsFHopdWlfAK/sDuGNH2vTdRkxtBazzBCAA=="
+  },
+  {
+   "key": "craftpip/catlatte",
+   "type": "theme",
+   "id": "catlatte",
+   "name": "Catppuccin Latte",
+   "version": "1.0.0",
+   "about": "Based on Catppuccin by Catppuccin (MIT), with softer tones for Paddock.",
+   "file": "catlatte.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "catlatte.json",
+     "sha256": "2e662b9ff856cf62017f312531459bc4c0c27e3c988caaff1c8950003bc09fc3",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "1e7d33c9e50f0cebb13ed366457f279f240407e7839c16e4435dfa17095a54c8",
+     "size": 260
+    }
+   ],
+   "sig": "ul1jtromNDjmylXns5uLxA2a62lFjmIgbz96gUY1QyEvNCe2lvhKNnPppXhahOgOwEpk/F1UwRwZSyq5GQNjDQ=="
+  },
+  {
+   "key": "craftpip/cobalt",
+   "type": "theme",
+   "id": "cobalt",
+   "name": "Cobalt",
+   "version": "1.0.0",
+   "about": "Based on Cobalt2 by Wes Bos (MIT), with softer tones for Paddock.",
+   "file": "cobalt.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "cobalt.json",
+     "sha256": "a687e3b683198cc20690a8fcfd8f5d65fc79e10574e0b459f6c59c7688ebb60e",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "1b4eeea8042d2fb70a5637906a131287a9b542135e428d9a0edadae7ef388271",
+     "size": 239
+    }
+   ],
+   "sig": "p8wBNuTqhOM1rjbpqprwhLSYa8WyPbDoRVgzZVbqaCBFwxuAcrCQkkJs5JDajUKKSmehWnLCNlCFMbQkTWaNCA=="
+  },
+  {
+   "key": "craftpip/cocoa",
+   "type": "theme",
+   "id": "cocoa",
+   "name": "Cocoa",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "cocoa.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "cocoa.json",
+     "sha256": "91a3f1bc152bd426bafb34c935c952f2547a424c9d32577542cd920fac2ee032",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "2261935adc022cae41f514b64ad909239b4b3d2453fa8936a0c66e6d74390e15",
+     "size": 222
+    }
+   ],
+   "sig": "AdVHFAYmhNcwHadSIN1kDKmwQzcgnCyWhhE0PmhQ/j0rrnuOxO0Q2BVykCjQFnYREFmoemIV0SeICTi2AWPvCg=="
+  },
+  {
+   "key": "craftpip/cottonsky",
+   "type": "theme",
+   "id": "cottonsky",
+   "name": "Cotton Candy Sky",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "cottonsky.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "cottonsky.json",
+     "sha256": "4b12e1707ea908de2667f05c5ef058ac5ec306d16eff4bf69a292b16dfddf66d",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "e77da754b6f69c4f2fb10eb948d745dfb5c9e04b2d8d1958c31dc03891c7def7",
+     "size": 243
+    }
+   ],
+   "sig": "JkhSkob4vLeRJ5rS9gqTcZKbQV1/tmcL4DLxKh6kxqKRd5+uwMshQ+eZ55eQIfgEFLBQoX1PZD+XhBYrF4AIAQ=="
+  },
+  {
+   "key": "craftpip/dot-matrix",
+   "type": "effect",
+   "id": "dot-matrix",
+   "name": "Dot matrix",
+   "version": "1.0.0",
+   "about": "A fine dark grid that makes dots of the letters.",
+   "file": "dot-matrix.json",
+   "licence": "MIT",
+   "tags": [
+    "calm"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "dot-matrix.json",
+     "sha256": "89f9cb5d0335862c7cb9bb0c17eead70b512089e2da0e021a972c51854deaf8e",
+     "size": 148
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "7c1da0a8b8d810187b729a9f367320cb53550b7d14c2977f172c6edfa063c68c",
+     "size": 235
+    }
+   ],
+   "sig": "G7/6Z4ubkevr1ZemAiirb5Gf0hRpY4chtFs7wycRLSScMiDw51pHXQhqoPOsTXunHx19xKg08mzS3rRuuAw/CA=="
+  },
+  {
+   "key": "craftpip/dracula",
+   "type": "theme",
+   "id": "dracula",
+   "name": "Dracula",
+   "version": "1.0.0",
+   "about": "Based on Dracula by Zeno Rocha and the Dracula team (MIT), with softer tones for Paddock.",
+   "file": "dracula.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "dracula.json",
+     "sha256": "0d6a5446c0671ac406711411efaf7def278f0172819d7fa1ba966a475725888d",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "6b177a793d1c106ce6efd1694e11d23e37c48fb87763a7bdd69eed03f019b4dc",
+     "size": 266
+    }
+   ],
+   "sig": "CiFMqvHbzWg+NC6/CWuR8dZ6ep/5ADJ5BTEwECWrXcd7MTqZFzp93te3u1UUiPFEB6X6dtZXpNDu+byTPOleBg=="
+  },
+  {
+   "key": "craftpip/everforest",
+   "type": "theme",
+   "id": "everforest",
+   "name": "Everforest",
+   "version": "1.0.0",
+   "about": "Based on Everforest by sainnhe (MIT), with softer tones for Paddock.",
+   "file": "everforest.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "everforest.json",
+     "sha256": "86a530d5d860a75e0f26202660a100720c13e3665311a74f32c2be4c9b8c404f",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "e5a5d24efabf0eca1115d6c4c27cf4b2fc685fa30bde05b46408a705154667f9",
+     "size": 254
+    }
+   ],
+   "sig": "6+9/2L2tzrdQoBDFt6C+kriykRbNYhi6d2rquG9JzmQ2Fv+IXSguaiZwSxT41IH4sf5B2GDhQ7SiptkUHpW4Cw=="
+  },
+  {
+   "key": "craftpip/fairyfloss",
+   "type": "theme",
+   "id": "fairyfloss",
+   "name": "Fairy Floss",
+   "version": "1.0.0",
+   "about": "Based on Fairy Floss by Amy Wibowo (MIT), with softer tones for Paddock.",
+   "file": "fairyfloss.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "fairyfloss.json",
+     "sha256": "83f3c772d2ae9a494535bf8b928b4ffa3a5fb3babcd446fe0ca3db1e24488f17",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "84f191af20a6fb961ab88611f49a4b4d0ac3af4b884db29da6cfa166c2201fe4",
+     "size": 259
+    }
+   ],
+   "sig": "J45CUOY614/0GYElFgE6sjF6/BdKa3NZtwutnkT4rTv6o9MHRRLBHoU18uVSel+b6+5wkL5VYhtoHU8Po2gFBg=="
+  },
+  {
+   "key": "craftpip/flexokidark",
+   "type": "theme",
+   "id": "flexokidark",
+   "name": "Flexoki Dark",
+   "version": "1.0.0",
+   "about": "Based on Flexoki by Steph Ango (MIT), with softer tones for Paddock.",
+   "file": "flexokidark.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "flexokidark.json",
+     "sha256": "1e2ab88476ddf500a336e3d6c0354e716441b456d1dff400d0aa159a836a2522",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "b8ca1d24d293a70ddfde048562b6b2f23135f47f0b93695bc8fb1435151382bb",
+     "size": 258
+    }
+   ],
+   "sig": "GjCWJGOCeGZEB7Da49TrWkSf9xg6+s68OBAPRcN7HiHtdzZXxQzxtWTnQj+XIDinY1WBrGK0GpAILmbuWgAJCw=="
+  },
+  {
+   "key": "craftpip/flexokilight",
+   "type": "theme",
+   "id": "flexokilight",
+   "name": "Flexoki Light",
+   "version": "1.0.0",
+   "about": "Based on Flexoki by Steph Ango (MIT), with softer tones for Paddock.",
+   "file": "flexokilight.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "flexokilight.json",
+     "sha256": "71a1656289a3246e810f1cdf33a8926f65fb1b2a97f76c7360b0dd9c9ff74538",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "d43dc0249b05b10391f8558dc2350e39b5a6fa040849d7289b72b60d5dd5f025",
+     "size": 262
+    }
+   ],
+   "sig": "JQPEt9rHrCnEANtYGWdLuiFWu7czoCBCecUFrSdOmz3kJ03ry9k7L/hwklI1HgYAzVT+5Yd5N59G5KXEcd8WAg=="
+  },
+  {
+   "key": "craftpip/focus-timer",
+   "type": "plugin",
+   "id": "focus-timer",
+   "name": "Focus timer",
+   "version": "1.0.0",
+   "about": "Counts down in the status bar, and says when it is time for a break.",
+   "file": "focus-timer.js",
+   "licence": "MIT",
+   "tags": [
+    "starter"
+   ],
+   "icon": "",
+   "screenshots": [
+    "screenshot.webp"
+   ],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "focus-timer.js",
+     "sha256": "9a6be101f1152391b66f7ba9007f0ec3207de7251914060c9dc78e538c1620cd",
+     "size": 876
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "0278b0cc2b3f3ca3ccf9a841398ae1b8e0a882b8c914b7324bdf21e6be77ee53",
+     "size": 301
+    },
+    {
+     "path": "screenshot.webp",
+     "sha256": "7dd25d06622210647739980ba0efe29a18ef77234ce2c4ecc06bc46b16e654b0",
+     "size": 33308
+    }
+   ],
+   "sig": "WqFGDe3ouHICT3NSjxKRUu4g7igwAfb80pIIRler2dWoRpTcF7GW/EXVX7lP/va2VVu4C4x+adX+0eUtNGHOAQ=="
+  },
+  {
+   "key": "craftpip/frappe",
+   "type": "theme",
+   "id": "frappe",
+   "name": "Catppuccin Frappé",
+   "version": "1.0.0",
+   "about": "Based on Catppuccin by Catppuccin (MIT), with softer tones for Paddock.",
+   "file": "frappe.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "frappe.json",
+     "sha256": "674a483619de07d61d486c7d0bd907b42e6046cde969536b440506359afc0d55",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "f6d0c8fa05b277a409b630b3de429a9d1120e92b8ee332ef2e9080c01459930a",
+     "size": 257
+    }
+   ],
+   "sig": "xa1cRxE4Ik9pMe9nL/Q34+hCMyItFv+qRo0HpRy4MpBjc3bVoXpSU/hUa2DjVaePV/odTjYewp5vgmd1cimeAw=="
+  },
+  {
+   "key": "craftpip/githubdark",
+   "type": "theme",
+   "id": "githubdark",
+   "name": "GitHub Dark",
+   "version": "1.0.0",
+   "about": "Based on GitHub’s themes by GitHub (MIT), with softer tones for Paddock.",
+   "file": "githubdark.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "githubdark.json",
+     "sha256": "a81164b1e01e58fe88626dac39730c11c430fbb394e1edd0c2f8863aeb2c0735",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "a8e32be83af890070101f92dcf6e925ba84979ba0c3d5f1dafdcd161cc5eb300",
+     "size": 261
+    }
+   ],
+   "sig": "+OAUmDsnhG2QnmHXHQ0xo2iIQTkTVMDur5MezXWEqpi5xdhGJxIulJ4JLtTKgBluyDehHSa36b6p2pR0mB1cDg=="
+  },
+  {
+   "key": "craftpip/githublight",
+   "type": "theme",
+   "id": "githublight",
+   "name": "GitHub Light",
+   "version": "1.0.0",
+   "about": "Based on GitHub’s themes by GitHub (MIT), with softer tones for Paddock.",
+   "file": "githublight.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "githublight.json",
+     "sha256": "b88ad81c1ec176a30dcffc882db7b06de46d6e1890ce14ec0abf8f39bf0cc9f7",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "825436453ddc35925deb8ee0f909f831acdc0ecfdc20e1b73cd92fbc5bab7797",
+     "size": 265
+    }
+   ],
+   "sig": "9haa2Huj3qLDNNzor44KZjngJKiH4k4Nr2Bh8MDp8NwYyQ0/Fhm38/IYD7wOosHXqBdwqXEPq/lUlImuKLAGAQ=="
+  },
+  {
+   "key": "craftpip/gruvbox",
+   "type": "theme",
+   "id": "gruvbox",
+   "name": "Gruvbox",
+   "version": "1.0.0",
+   "about": "Based on Gruvbox by Pavel Pertsev (MIT), with softer tones for Paddock.",
+   "file": "gruvbox.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "gruvbox.json",
+     "sha256": "d1afe14a002c4937b37774742655f526c8ec6113d0c08888fa4db51efd5755e6",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "547f1feae5d95deabd11245ab9b4263d3020f156a36099c8f90eba3a403104a8",
+     "size": 248
+    }
+   ],
+   "sig": "Xbrs5s71BQ24Glqk/tN37AxEo51y+OjdCo81WonEdpFMl6afnf6KkntfoCSORzu03q25BwSZKd3pwkDWcDX8DA=="
+  },
+  {
+   "key": "craftpip/gruvlight",
+   "type": "theme",
+   "id": "gruvlight",
+   "name": "Gruvbox Light",
+   "version": "1.0.0",
+   "about": "Based on Gruvbox by Pavel Pertsev (MIT), with softer tones for Paddock.",
+   "file": "gruvlight.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "gruvlight.json",
+     "sha256": "ba0dbfb7640e95a8e9edc5d20ba42f35709fafb56d85f996d84f7a1cd4d6d23c",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "a6d25488ff685b24e098507608238091c9e0a2bce7436bed4ec6e09a50a91971",
+     "size": 259
+    }
+   ],
+   "sig": "WNBFdmIFeSdBP+pScuxWScn7ub4EvRRL+m4YNToIQySLDVwh4qgh/8rTeFA41DfC7bhih824IjbXCvLOjSCpAw=="
+  },
+  {
+   "key": "craftpip/harbour",
+   "type": "theme",
+   "id": "harbour",
+   "name": "Harbour",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "harbour.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "harbour.json",
+     "sha256": "2ad0d556108f8dc9507a44d3098865c15db593b8e87c0b019c8c9ecb9f8ba555",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "d91f869c5670b7164cceb7c96d12dd03fe621cad76c3fade600e6de6e41b9914",
+     "size": 228
+    }
+   ],
+   "sig": "/FJosokPeobyG7n1tlx92vRTlx7vSo8+oP/W9G6YPh3nbhmTE5rMdqqzXfrpk7qGQVy2zx2hTSYzV6vXGTQmAA=="
+  },
+  {
+   "key": "craftpip/honeybee",
+   "type": "theme",
+   "id": "honeybee",
+   "name": "Honey Bee",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "honeybee.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "honeybee.json",
+     "sha256": "c36ae83e93fd5a658a5f055ee1cc32b67048fd83af500900e2f908ced82adce4",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "7a615bd28ec4027f4b3a2c8fe3274d4feddc149e8db6d981da09ba1bbaf50476",
+     "size": 234
+    }
+   ],
+   "sig": "DcWgHHliEPr7G5oTrhJ8h/H0QYqeyo7Hg60QsNsHGZUU1Ljh42XVV63oI1zeu1PfTPU+7TJisi4N9L/dyoB9Cg=="
+  },
+  {
+   "key": "craftpip/horizon",
+   "type": "theme",
+   "id": "horizon",
+   "name": "Horizon",
+   "version": "1.0.0",
+   "about": "Based on Horizon by Jonathan Olaleye (MIT), with softer tones for Paddock.",
+   "file": "horizon.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "horizon.json",
+     "sha256": "ebcd5ed7b79544f8e933b57a93deaacce7a3e6dd51c42dc5fc70c42f3de2e042",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "ef528f9c677682b61cf32eae0907e5ffa4c2aea606eb82069e669a034573cf60",
+     "size": 251
+    }
+   ],
+   "sig": "Ir79CwmxM1RKJthCvZlfKfPYIjVOUJXZpGW35a/VRZoekg2tCWkHZIgXJ24bSJoCAgSRy8cnWa7sQFVFFnJfBg=="
+  },
+  {
+   "key": "craftpip/kanagawa",
+   "type": "theme",
+   "id": "kanagawa",
+   "name": "Kanagawa",
+   "version": "1.0.0",
+   "about": "Based on Kanagawa by Tommaso Laurenzi (MIT), with softer tones for Paddock.",
+   "file": "kanagawa.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "kanagawa.json",
+     "sha256": "2142ee0a69c86f7525f0a8bc9b9024748877dc349bb4638fa67ff4263d7f24f6",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "43215e5f306fb52e2f1671b23b73354126eab11d394736042836f628567c3fbb",
+     "size": 255
+    }
+   ],
+   "sig": "e2qDy7v4xVt6l272FUgarz9P3mlWp5/6uSSlCAJ3s4x4B10dxSQ6rCYwk03YRPhhKH3EPTmWuavGXjCp1WxmDQ=="
+  },
+  {
+   "key": "craftpip/lavender",
+   "type": "theme",
+   "id": "lavender",
+   "name": "Lavender",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "lavender.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "lavender.json",
+     "sha256": "eae8e46d3603550bd2c7f820c01177f977e908a690a1b98959cfc1ddd79a02b9",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "18a598cc536e3ef516be307a3eab9b124980e92165ff983e11303bf2a1a43137",
+     "size": 233
+    }
+   ],
+   "sig": "tcVxqTiDJYbYmM17VjMFhZxmvdFOfYTc6u1A3wL2npzHks10dk+XmWoRB9X5XcRXuA33ukaFmvc8g1skqUACAg=="
+  },
+  {
+   "key": "craftpip/light",
+   "type": "theme",
+   "id": "light",
+   "name": "Light",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "light.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "light.json",
+     "sha256": "557d8c9a7b46878033deb0f542cac5ea2f75f82a66bc9bc33ab90fee2aa05fab",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "440ab27d6d78184882ff664fc5f3e89f0b9d68748e4781dfde2a6488434139af",
+     "size": 224
+    }
+   ],
+   "sig": "hFVWWS3R0Wp+x7DN2BXz1NbyNOESlWfA2XA8g8p1fRyY5gMULc9x5+gOIUmpf8jroMHPRaKG75buQiOsW+ABBQ=="
+  },
+  {
+   "key": "craftpip/linen",
+   "type": "theme",
+   "id": "linen",
+   "name": "Linen",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "linen.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "linen.json",
+     "sha256": "435c255b5b98495e2792b06eb0f7c684545606dd09686713189752b776f1e8c8",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "3a935e70660dd3d5b1be17428cdd49c25603cdc0c6d54cfd58e73f4cd5f86fd7",
+     "size": 224
+    }
+   ],
+   "sig": "ExsltKw/uUheQkGBOwTIIzNy4Nj0/HY7aCJCZ0IZOtvuEVaXIZTldQdSYi4QDe4LPk3VNLf+wg7r2sQzs+/TCA=="
+  },
+  {
+   "key": "craftpip/macchiato",
+   "type": "theme",
+   "id": "macchiato",
+   "name": "Catppuccin Macchiato",
+   "version": "1.0.0",
+   "about": "Based on Catppuccin by Catppuccin (MIT), with softer tones for Paddock.",
+   "file": "macchiato.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "macchiato.json",
+     "sha256": "ba89e558cba4cab47fbd77d8236bf7fcf7c60fcbbb83207e02f5144e399c9706",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "6770f8f943c7d1508e88ce9c66d8e8aa886af6523196a37859e09091b8bf6c18",
+     "size": 265
+    }
+   ],
+   "sig": "qTowSeUWHlkpUtIZevyXVldoqmZlAEiKs9HAn23pRPQfyfDVio6O4dtoxFd3n7wJRLNxFeqA4fXWI81XtUjWCQ=="
+  },
+  {
+   "key": "craftpip/matchanight",
+   "type": "theme",
+   "id": "matchanight",
+   "name": "Matcha Mochi",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "matchanight.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "matchanight.json",
+     "sha256": "255fabba38917208a1267962fd5137702a3cf472a12e1c89818da92ba989c8c5",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "68017a6898cfb997f6fbe8ccf644f5e75805816b4256baa58b10f5d27fb9030b",
+     "size": 241
+    }
+   ],
+   "sig": "zu/ein16hcTXqjJlGVdGEXp3oo142EdUZzjMzhG8yMAcdkcOqmNf1HbGP5yJpazq9EaS/87KJiozizGM22hUAg=="
+  },
+  {
+   "key": "craftpip/mermaid",
+   "type": "theme",
+   "id": "mermaid",
+   "name": "Mermaid Lagoon",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "mermaid.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "mermaid.json",
+     "sha256": "640e4b7f1f39d18872dc937012cb553d700a8f3ddb7118beb80f8bf200413fe0",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "fb60d22bb5e41ad0e656e45321a1aea993af965f7bea753e27623a928ad32acd",
+     "size": 235
+    }
+   ],
+   "sig": "lozQCAJvIg1I12BdauTMZ6fP9ZH6zbhAJsZ48szoi9TmZhzlX58qrknnjKBmnxgobayXOoGlxxqBHhprYCszDA=="
+  },
+  {
+   "key": "craftpip/midnight",
+   "type": "theme",
+   "id": "midnight",
+   "name": "Midnight",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "midnight.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "midnight.json",
+     "sha256": "76f53cfcb95e488c1375432ee8c73238a93be843d82994f1e5b619e869329259",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "c2b40a00818c49f292cba5cad5771ec66be9e68230b560aa8835011c13246e5e",
+     "size": 231
+    }
+   ],
+   "sig": "jSToc9/lDPp0C5vHtmohsCogpK4jfJTB75pAj4QdM7cHv8qV033QX20TRlrV5BHObZMRSROpID0hwNQPJvTIAQ=="
+  },
+  {
+   "key": "craftpip/mintchoc",
+   "type": "theme",
+   "id": "mintchoc",
+   "name": "Mint Chocolate",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "mintchoc.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "mintchoc.json",
+     "sha256": "7c74b51073da8efb97c5ebab509b2245e1e6c1cfcc84c8ef832982ee3ed11f9d",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "3d4d2f33e7d3cc2e550820b40b287a43576a6e7f25a6a03b9ed705f0df4b84d2",
+     "size": 239
+    }
+   ],
+   "sig": "DO76d8zS9sDyaox0LBjNLgS5MoFuuUGrR2NcZFiK9mT+JqBcCcv2r6KDPcdWbNJygoPh6SZZdHdr1kXKdISnBw=="
+  },
+  {
+   "key": "craftpip/mocha",
+   "type": "theme",
+   "id": "mocha",
+   "name": "Catppuccin Mocha",
+   "version": "1.0.0",
+   "about": "Based on Catppuccin by Catppuccin (MIT), with softer tones for Paddock.",
+   "file": "mocha.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "mocha.json",
+     "sha256": "dd294a997d4b70b96c07729cf734f6f56c7d85f052d3f89aca918262434a6960",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "2da5168ee56b69a64c4cf915534fcec173552c838a3076511f67d72d58d1338d",
+     "size": 253
+    }
+   ],
+   "sig": "DqjHEVm0tXOFQUIF6IKAJSC+xx2aI1r001CTjzRzyFPozfm5BP8r+6aXjugJMHNhUjlm4IZSxcBppjbFM5yTDQ=="
+  },
+  {
+   "key": "craftpip/neapolitan",
+   "type": "theme",
+   "id": "neapolitan",
+   "name": "Neapolitan",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "neapolitan.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "neapolitan.json",
+     "sha256": "8449735c834c546c16488c9c16e76f654b62580c0aebce22272e794d44726471",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "9b197fff9098a4ca671e33817a73850b2d3894e3a706527239d809cd1bb2c687",
+     "size": 239
+    }
+   ],
+   "sig": "AYNwOOJwFGb0Ov/W44uX2+gOw54pgC7kZnBlOnjb2BvTuEq5w2JT+CFlubzXF2OSOvpyzLy/CAf6W5BYtGb9Dw=="
+  },
+  {
+   "key": "craftpip/nightowl",
+   "type": "theme",
+   "id": "nightowl",
+   "name": "Night Owl",
+   "version": "1.0.0",
+   "about": "Based on Night Owl by Sarah Drasner (MIT), with softer tones for Paddock.",
+   "file": "nightowl.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "nightowl.json",
+     "sha256": "b0208dff4acddde97541271f61ad4ea1ab83cfe98f1231692caa9607d26e464c",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "94bdb6478f5fa4e6e6b977dfb612ecc6b397ed642314d2ffae132eded229ac32",
+     "size": 254
+    }
+   ],
+   "sig": "fhbEtrNGax6BDmlHkKXPSYaUu+bNXcnWSRWFLkfgtTXg7rL9MNsz+/sTQ3zkZDhbNucJdID+MuW1Sfb03RkTDA=="
+  },
+  {
+   "key": "craftpip/nord",
+   "type": "theme",
+   "id": "nord",
+   "name": "Nord",
+   "version": "1.0.0",
+   "about": "Based on Nord by Sven Greb (MIT), with softer tones for Paddock.",
+   "file": "nord.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "nord.json",
+     "sha256": "11df61a34230f3fa383f6361a15e2084837a0d4efb6b6a01fb959541cf1dd2ab",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "2d2e7aae55a903330b8261bfc488bb0a5e42f48082160943a5d4b4e432cb483c",
+     "size": 232
+    }
+   ],
+   "sig": "dX/0Ld6d9I8mrETsql0VHfuv/zpAX8qKWCzNUiM4UP6JXbzrQnMpTJFp1RerwWkh+gZmpkpPo8SZOz2xnEfLBA=="
+  },
+  {
+   "key": "craftpip/notes",
+   "type": "plugin",
+   "id": "notes",
+   "name": "Notes",
+   "version": "1.0.0",
+   "about": "A notepad beside the terminal, the same on all your devices.",
+   "file": "notes.js",
+   "licence": "MIT",
+   "tags": [
+    "starter"
+   ],
+   "icon": "",
+   "screenshots": [
+    "screenshot.webp"
+   ],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "notes.js",
+     "sha256": "77b27828885f89db4d5003db854fb0cda5fa7acf7e84b91297dd2551d08f8ae9",
+     "size": 922
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "f4a9b8f071b16f0f1f23acfea5274f783680cf4f8d0f183a5e4973e6507679a0",
+     "size": 275
+    },
+    {
+     "path": "screenshot.webp",
+     "sha256": "86cb89ae61fc4d5c10576f7a73e69f27a8a95aabbe3ad813909d56e7dbd49eac",
+     "size": 41688
+    }
+   ],
+   "sig": "IGmnwyGdv1Ki15IeMv/EU6bXdT7DwXOtHgGDhCsIAOzcxJEBS2z4LxHIsAO07HM1CQN5Bgk5ahQ1fYE31dhTAw=="
+  },
+  {
+   "key": "craftpip/onedark",
+   "type": "theme",
+   "id": "onedark",
+   "name": "One Dark",
+   "version": "1.0.0",
+   "about": "Based on One Dark by GitHub, for Atom (MIT), with softer tones for Paddock.",
+   "file": "onedark.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "onedark.json",
+     "sha256": "f53fcce5721d2a6a979b574191babdaad751eeb14c044d89029bbec2bfa0123d",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "f3b0d9d29623beb0c81d02cdf5f7ccc7d1d6ec9de0d51253007f128faf5b6aee",
+     "size": 253
+    }
+   ],
+   "sig": "Jr6evgvsDRbNm6fatPT9XDtLWl2hzGfdnaLPsV4zsFVFmkICKlHixNpeluJFKx3mzqxaRyq3dWqAETo6pj66CA=="
+  },
+  {
+   "key": "craftpip/oxocarbon",
+   "type": "theme",
+   "id": "oxocarbon",
+   "name": "Oxocarbon",
+   "version": "1.0.0",
+   "about": "Based on Oxocarbon by Nyoom Engineering (MIT), with softer tones for Paddock.",
+   "file": "oxocarbon.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "oxocarbon.json",
+     "sha256": "7236fdd810e5442c1baa3becfc5bca678bafd33fed8c5144816c4cc6092722c2",
+     "size": 711
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "b9d6ca684047171c6776f0a122031503a97582dd6f43eee734b1a50557a82a26",
+     "size": 260
+    }
+   ],
+   "sig": "NPYq5A95OB44u/+WTm9JbhrCLZ0SaDsCCPUTFVqpU9s1zmx97OsNcoikplXDCVjZCknKUaRiJAdwHNFJISLzAg=="
+  },
+  {
+   "key": "craftpip/paper",
+   "type": "theme",
+   "id": "paper",
+   "name": "Solarized",
+   "version": "1.0.0",
+   "about": "Based on Solarized by Ethan Schoonover (MIT), with softer tones for Paddock.",
+   "file": "paper.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "efae57b7c47294b3b6f4b71b37bd5112d9201957bf5ded447df119da37705362",
+     "size": 252
+    },
+    {
+     "path": "paper.json",
+     "sha256": "30550d1432ff2314b48d2cd0490e9f1634c3354b8dac40b4e5863b1e3919ea9c",
+     "size": 712
+    }
+   ],
+   "sig": "dmzPl9ZU8ELhtJxNp5IGWyc/oUkH0k64FfXzWCkf9DHSw2vTrj0kdW6K+SVKJC5Jzt/Q6fRYyUpp6C3uzg7eAg=="
+  },
+  {
+   "key": "craftpip/paper-boat",
+   "type": "bubble",
+   "id": "paper-boat",
+   "name": "Paper boat",
+   "version": "1.0.0",
+   "about": "A folded paper boat that rides the waves of the voice. Look into it from above.",
+   "file": "paper-boat.json",
+   "licence": "MIT",
+   "tags": [
+    "water",
+    "paper"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "65506609413705c0744b137fd66fcc9036abdf03f64f8c04a90c5884ccf45d3c",
+     "size": 278
+    },
+    {
+     "path": "paper-boat.json",
+     "sha256": "61b1b8297692c4b5a32c24b38a10699b2ea579735ef46ba8e867c8ee8d9b14c7",
+     "size": 3467
+    }
+   ],
+   "sig": "VPncQXySQs/eh/wNAiGQxFoH4an62NAnS04yvcQIWe1JDk15NYjrugAPVDtVNOjIBuKBk1lfK87IWZYfRtNPDA=="
+  },
+  {
+   "key": "craftpip/peachy",
+   "type": "theme",
+   "id": "peachy",
+   "name": "Peach",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "peachy.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "f6aab5dcf9589d7a42bb79531eb6add26d81edba83f8421472757ecf744cbf14",
+     "size": 226
+    },
+    {
+     "path": "peachy.json",
+     "sha256": "3441fe3799a58c9e8d37f33d1d8fce0ed9d24a20499af8c1b83503b9e0f98324",
+     "size": 712
+    }
+   ],
+   "sig": "rX0RDOJftCXc77Hm0Tx6CLL+VYS+jwTVyRtr63wjuk3XxO7dtz59UkjOMktS4poOAvM0i79iCN8eHnTT+pXHBA=="
+  },
+  {
+   "key": "craftpip/pine",
+   "type": "theme",
+   "id": "pine",
+   "name": "Pine cabin",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "pine.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "269fb124a5fed20725a5dfddd7ebcd4194660f9f87534facf16c3ac2d8fb4d3b",
+     "size": 225
+    },
+    {
+     "path": "pine.json",
+     "sha256": "41abc2e77e87c91977fbd7f89245b238bf17f47f3440b2abbead145b378acd79",
+     "size": 711
+    }
+   ],
+   "sig": "JnoRW9b7+aWJ+Glkb00MUpZgOUeFklrGRd1JKU7RQDB+n/n4HaKfndx8oRUD37moVqN+acOYUM4ojjbWtMcRDw=="
+  },
+  {
+   "key": "craftpip/plum",
+   "type": "theme",
+   "id": "plum",
+   "name": "Plum",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "plum.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "f4028b336692c45031b2513df7d9e019fcc6174d97ff3fd06a63c31b1c7cb1a9",
+     "size": 219
+    },
+    {
+     "path": "plum.json",
+     "sha256": "8b14749148de9d8f80ad53a4db18035aef55e4e9a258082d23d156c08cd3d4d2",
+     "size": 711
+    }
+   ],
+   "sig": "9w+p10LAS5TXNqc+UypRfFoExnqAiBmpoUiAdqICDXw9iISvmYn2JzhN30LhfEqsgRPxRWjL3G3dk7EQX6/bDQ=="
+  },
+  {
+   "key": "craftpip/quick-prompts",
+   "type": "plugin",
+   "id": "quick-prompts",
+   "name": "Quick prompts",
+   "version": "1.0.0",
+   "about": "Your own prompts, one tap away. They go to the tab in front.",
+   "file": "quick-prompts.js",
+   "licence": "MIT",
+   "tags": [
+    "starter"
+   ],
+   "icon": "",
+   "screenshots": [
+    "screenshot.webp"
+   ],
+   "needs": "",
+   "may": [
+    "type"
+   ],
+   "internet": [],
+   "scripts": {},
+   "why": {
+    "type": "It sends the prompt you tap to the tab in front."
+   },
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "41a31165884a06b6d1601fc050f2138ed31ffe05f018ae5c49c727a0d98a529b",
+     "size": 374
+    },
+    {
+     "path": "quick-prompts.js",
+     "sha256": "d1e4657d9dd2dc960c0e3d87f3aa5809d4b442b304558d65e64b625f332e5ef3",
+     "size": 1911
+    },
+    {
+     "path": "screenshot.webp",
+     "sha256": "0997aa2bf5999706a138c573c1769e574ffd68c3e48f90d29db5d6cfb230329a",
+     "size": 45456
+    }
+   ],
+   "sig": "3ZIWCC0t70yYiaqg2eQhCBtA+Ht4l+NSOu0Rg83mB+iOQmy4/GnXoqOD3SBgpZtGjgGjl/8GsWKqGhRpR2aRCA=="
+  },
+  {
+   "key": "craftpip/rosepine",
+   "type": "theme",
+   "id": "rosepine",
+   "name": "Rosé Pine",
+   "version": "1.0.0",
+   "about": "Based on Rosé Pine by Rosé Pine (MIT), with softer tones for Paddock.",
+   "file": "rosepine.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "eaf394c19c90351502f695b52dd4cb01729423ab705d064cb72c0108776c7c2c",
+     "size": 253
+    },
+    {
+     "path": "rosepine.json",
+     "sha256": "f3d5f0d2d158afef03606319f2a43dbc8526c14c7661bb8ac9359c96582b4e27",
+     "size": 711
+    }
+   ],
+   "sig": "J6M9QrjcODFKdiTq+xaDFLiSytNZFhKquv4slQowlI6yeHCgEzK09UxGR95Hl1HDin0GwV3bjVtTMyh7ocDECQ=="
+  },
+  {
+   "key": "craftpip/sage",
+   "type": "theme",
+   "id": "sage",
+   "name": "Sage",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "sage.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "e32227ff3a5bc60af274adc91f7b7cd1cdb600fd3c3acfabeb0c5ff6d3b1da70",
+     "size": 221
+    },
+    {
+     "path": "sage.json",
+     "sha256": "6ddd800f84a819409b4060cdb718f79584247e4103db35ff152fa362ed0bd33e",
+     "size": 712
+    }
+   ],
+   "sig": "rC6cAiHIaIIYCc08GipwyATLJTM0+N0n37qdSflnN43+5zQIEtH04iHvFHAgg7p0rTz+FgfAK5xRQJTICyAiDQ=="
+  },
+  {
+   "key": "craftpip/soft-lines",
+   "type": "effect",
+   "id": "soft-lines",
+   "name": "Soft lines",
+   "version": "1.0.0",
+   "about": "Fine dark lines, as on an old screen.",
+   "file": "soft-lines.json",
+   "licence": "MIT",
+   "tags": [
+    "calm"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "3db88b938aaf9349709c4cff55cd3567810db1fb4603c4e6fbc324f3d099b283",
+     "size": 224
+    },
+    {
+     "path": "soft-lines.json",
+     "sha256": "0032cf4de241c9dafffd00b9e552772744d24c4ba32559298321ac68be247289",
+     "size": 150
+    }
+   ],
+   "sig": "gHjthmIjo+nMr06vqE7wqV8KcWMYxP9dOUcrZTEBE3ySmZZya/bRcdTm+1Vaeogw/bc0XheXcuJ2skQN7kaYBw=="
+  },
+  {
+   "key": "craftpip/solardark",
+   "type": "theme",
+   "id": "solardark",
+   "name": "Solarized Dark",
+   "version": "1.0.0",
+   "about": "Based on Solarized by Ethan Schoonover (MIT), with softer tones for Paddock.",
+   "file": "solardark.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "6477b3869c7c92ebe311b22309006badb315184bb8c56f850767e655d4c3adec",
+     "size": 264
+    },
+    {
+     "path": "solardark.json",
+     "sha256": "23c5bea21ec6dc80f758732c7e3dd72b822493d3109c4a0393021607dcc012c2",
+     "size": 711
+    }
+   ],
+   "sig": "n5pNjNz8CeRo1yuydXYEjEU1OxICT9XD0j3UNDDEVTb3upWV1GzH/UhmlFR7FuMrA8zWUNLvPg0a98MVtFQrDQ=="
+  },
+  {
+   "key": "craftpip/starrybear",
+   "type": "theme",
+   "id": "starrybear",
+   "name": "Starry Bear",
+   "version": "1.0.0",
+   "about": "A dark theme that comes with Paddock.",
+   "file": "starrybear.json",
+   "licence": "MIT",
+   "tags": [
+    "dark",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "2c47f8ee6d5fbcae164c95b9f2208cea57d1fdd3570dcf9bb678b1fd948c521e",
+     "size": 238
+    },
+    {
+     "path": "starrybear.json",
+     "sha256": "3dde4b2d2c0860a20779470106f4f30a046b936b84150cf04589bb12eb8d9d45",
+     "size": 711
+    }
+   ],
+   "sig": "Gcp5rtBBB+JLIflIQYHRa7DoYhlijytuT9+B724OoecVCjuiWjuwNIodbdnKnhSTFxnnmjyWu1jZHIMuc2fsAQ=="
+  },
+  {
+   "key": "craftpip/strawmilk",
+   "type": "theme",
+   "id": "strawmilk",
+   "name": "Strawberry Milk",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "strawmilk.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": true,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "43fe8269c3b718322ee731d2c3f59e7b1eeec41d06bf0772829ea826da46de09",
+     "size": 242
+    },
+    {
+     "path": "strawmilk.json",
+     "sha256": "e62b8d42deef25570fc40281d9ddfdd4be3e0db710390801c678a119f6bb474a",
+     "size": 712
+    }
+   ],
+   "sig": "iU11xJ/jwrWVVk58ay+TkJwFQtVz1d8Y43XbZyD+Xv8wnZ8FAnnH/Fga4OE5LlIwznND5NilqA3QyHZcgMvWDg=="
+  },
+  {
+   "key": "craftpip/sunrise",
+   "type": "bubble",
+   "id": "sunrise",
+   "name": "Sunrise",
+   "version": "1.0.0",
+   "about": "The sun comes up behind the hills when somebody speaks.",
+   "file": "sunrise.json",
+   "licence": "MIT",
+   "tags": [
+    "sun",
+    "hills"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "7bea54b029941c29bc3a4304ab52e264128d8950b6555acd345faaf34c07cd28",
+     "size": 243
+    },
+    {
+     "path": "sunrise.json",
+     "sha256": "b0271a88e8ae685741e626986e82ed9e533a63d00c76412f40f7ebe3634505ff",
+     "size": 3778
+    }
+   ],
+   "sig": "vC/b2uCWjFCnKerNhGXHt9ThPMmYxH3lG/TY909ByPtODm7MbZOuItMGij8WqAagx6A0xVb5Cx7tbRSFfgcfDw=="
+  },
+  {
+   "key": "craftpip/synthwave",
+   "type": "theme",
+   "id": "synthwave",
+   "name": "Synthwave",
+   "version": "1.0.0",
+   "about": "Based on SynthWave ’84 by Robb Owen (MIT), with softer tones for Paddock.",
+   "file": "synthwave.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "0529b662cd48abc228866bc2479c7fc1f4c31fce5457b5de1d333449a4fb7e17",
+     "size": 258
+    },
+    {
+     "path": "synthwave.json",
+     "sha256": "38fc4931f85db9d985724de1e192e03022e7418ac1b3102dc36a0a7afce877aa",
+     "size": 711
+    }
+   ],
+   "sig": "5FzQ6gyVn1VfYiVkAl/B5IGbd5vY6/zoHDymUxT3Zz09w7zKCm0e7c16Tao7g+bvQQjOyznNALsMN3ZQrhjgAw=="
+  },
+  {
+   "key": "craftpip/tokyo",
+   "type": "theme",
+   "id": "tokyo",
+   "name": "Tokyo Night",
+   "version": "1.0.0",
+   "about": "Based on Tokyo Night by enkia (MIT), with softer tones for Paddock.",
+   "file": "tokyo.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "78ceeed22dbc0b28a3611bf84b70bf78b2c4a6b935c7c4e2b79b636db6729f3e",
+     "size": 244
+    },
+    {
+     "path": "tokyo.json",
+     "sha256": "2a3dc43a21f84bbaa79b13ccd61c50f0d9ca8864bf3668dc9b44006080bc416e",
+     "size": 711
+    }
+   ],
+   "sig": "tX2tvY0/bub+cZk0qf7ExiJOskJ8OkyuZ4Nqbv/OS9LjGgF4xMhPsYI0gtcCOKqoSp8zflA8L92aHY+1hxfeBg=="
+  },
+  {
+   "key": "craftpip/tokyoday",
+   "type": "theme",
+   "id": "tokyoday",
+   "name": "Tokyo Day",
+   "version": "1.0.0",
+   "about": "Based on Tokyo Night by enkia (MIT), with softer tones for Paddock.",
+   "file": "tokyoday.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "ee7e347607254162fe569a102a8e786214a6b24dfdb83a67f313f57ef6e0fa5b",
+     "size": 249
+    },
+    {
+     "path": "tokyoday.json",
+     "sha256": "8d61bae3cc13b96c15e046ce9015f800841cc01097d05feb76ee053107b98037",
+     "size": 712
+    }
+   ],
+   "sig": "XqDBRzHNPLnyAdpHTM0V2XCgdZd+c7F56RCi5PewTGvNhxJz40Lzd1nXlzrg8G72S+6H1zFxpt9ti3IbK4EGAA=="
+  },
+  {
+   "key": "craftpip/vesper",
+   "type": "theme",
+   "id": "vesper",
+   "name": "Vesper",
+   "version": "1.0.0",
+   "about": "Based on Vesper by Rauno Freiberg (MIT), with softer tones for Paddock.",
+   "file": "vesper.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "a229ac160fa595f86be327d557316ff563d62929f70daf1d5368d03660eb5718",
+     "size": 245
+    },
+    {
+     "path": "vesper.json",
+     "sha256": "5f6860d49cb9ac584f096da0352a661296d228ecff9a85f3aa48d039d581734d",
+     "size": 711
+    }
+   ],
+   "sig": "AOIFxnY06h1VaUXln1uIyFFzwTWD1/ccffZI0/6KD5em9X5qtamnLbezgN4+sKh/o4FO83Mh9TB9mGkuhdC4Bg=="
+  },
+  {
+   "key": "craftpip/warm",
+   "type": "effect",
+   "id": "warm",
+   "name": "Warm",
+   "version": "1.0.0",
+   "about": "A thin amber veil over the terminal.",
+   "file": "warm.json",
+   "licence": "MIT",
+   "tags": [
+    "calm"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "d02293642f338d7c405791514c52fa7e466d0cdd9d411c95dea3524b9224f5b5",
+     "size": 205
+    },
+    {
+     "path": "warm.json",
+     "sha256": "493f8374fe24e8588d02c90c6fe33bd120fa31fac0d946315132f3c09bff10ba",
+     "size": 106
+    }
+   ],
+   "sig": "zZGtRr5sftp3Mj5pSI+Y+SeEA4XdAk48d7Cai2ySY/YXcomGIx5zbHfG2i+hYCzhUtkz+noWOVfGa3J7X/1DCQ=="
+  },
+  {
+   "key": "craftpip/water",
+   "type": "bubble",
+   "id": "water",
+   "name": "Water",
+   "version": "1.0.0",
+   "about": "A glass ball that fills with water, higher the louder the voice is.",
+   "file": "water.json",
+   "licence": "MIT",
+   "tags": [
+    "water",
+    "calm"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "e1d2f69613dde9b5f9008b790ab5d788f47f6db9baa5b2a70310ba8acb3b5197",
+     "size": 250
+    },
+    {
+     "path": "water.json",
+     "sha256": "765e18a700d3de7388b3901bcc9de9d08da7e04bc3ddb89e046c00a6a5b860a9",
+     "size": 2268
+    }
+   ],
+   "sig": "9qAurGClYZX+BeW4np/KLiM0LrFn4HLQ8I1tDKv9qoDAOqNvVh7ZLBSvgUL7ubph+jBiu8UBcq27qzSQe1g4AA=="
+  },
+  {
+   "key": "craftpip/watermelon",
+   "type": "theme",
+   "id": "watermelon",
+   "name": "Watermelon",
+   "version": "1.0.0",
+   "about": "A light theme that comes with Paddock.",
+   "file": "watermelon.json",
+   "licence": "MIT",
+   "tags": [
+    "light",
+    "original"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "c088d6c163b7769f7b682a2bc08e7d9609bf2735aca1cdb337b1330502536b8e",
+     "size": 239
+    },
+    {
+     "path": "watermelon.json",
+     "sha256": "dbeda41afa0cc4754a2317905516a40e8bd445c7a385429665795314091f2697",
+     "size": 712
+    }
+   ],
+   "sig": "fBOQualu3T7yKNO836cJnBFDN2mwI5BOvt8cY2S3Xfmb2L83ndcsS+2SDKiEPQ/v/XSKbMIFkn8TVFYNWS3rBA=="
+  }
+ ],
+ "removed": [],
+ "sponsors": []
+}

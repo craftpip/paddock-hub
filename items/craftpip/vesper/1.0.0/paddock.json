@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "vesper",
+ "name": "Vesper",
+ "about": "Based on Vesper by Rauno Freiberg (MIT), with softer tones for Paddock.",
+ "file": "vesper.json",
+ "tags": [
+  "dark"
+ ]
+}

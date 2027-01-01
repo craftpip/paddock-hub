@@ -1,0 +1,16 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "plugin",
+ "id": "notes",
+ "name": "Notes",
+ "about": "A notepad beside the terminal, the same on all your devices.",
+ "file": "notes.js",
+ "screenshots": [
+  "screenshot.webp"
+ ],
+ "tags": [
+  "starter"
+ ]
+}

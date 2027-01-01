@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "horizon",
+ "name": "Horizon",
+ "about": "Based on Horizon by Jonathan Olaleye (MIT), with softer tones for Paddock.",
+ "file": "horizon.json",
+ "tags": [
+  "dark"
+ ]
+}
