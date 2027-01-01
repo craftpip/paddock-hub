@@ -1,0 +1,13 @@
+{
+ "paddock": 1,
+ "version": "1.0.0",
+ "licence": "MIT",
+ "type": "theme",
+ "id": "poimandres",
+ "name": "Poimandres",
+ "about": "Based on Poimandres by Paul Henschel (MIT), with softer tones for Paddock.",
+ "file": "poimandres.json",
+ "tags": [
+  "dark"
+ ]
+}

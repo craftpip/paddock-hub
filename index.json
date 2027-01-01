@@ -1,6 +1,6 @@
 {
  "hub": 1,
- "updated": "2027-01-01T10:30:05Z",
+ "updated": "2027-01-01T21:28:19Z",
  "items": [
   {
    "key": "craftpip/aura",
@@ -524,6 +524,53 @@
     }
    ],
    "sig": "JkhSkob4vLeRJ5rS9gqTcZKbQV1/tmcL4DLxKh6kxqKRd5+uwMshQ+eZ55eQIfgEFLBQoX1PZD+XhBYrF4AIAQ=="
+  },
+  {
+   "key": "craftpip/dawn",
+   "type": "theme",
+   "id": "dawn",
+   "name": "Rosé Pine Dawn",
+   "version": "1.0.0",
+   "about": "Based on Rosé Pine by Rosé Pine (MIT), with softer tones for Paddock.",
+   "file": "dawn.json",
+   "licence": "MIT",
+   "tags": [
+    "light"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "dawn.json",
+     "sha256": "80bb15990839b6534010e6da0d77bed33276c9f9273d1ffce3f8ae5627c0bb42",
+     "size": 712
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "ada3953b7eec6bcd37855fd0ea44b30aa0b17a6b39073000af6bc451553074f4",
+     "size": 251
+    }
+   ],
+   "sig": "orb3rVSHF5isJBUkHotxgX7E1QAi2OLuWpK44QG0Ii5aZ7z61mCu92rcCXSwgsWX0K8nfV5qolxfvvFf3MzDAA=="
   },
   {
    "key": "craftpip/dot-matrix",
@@ -2246,6 +2293,53 @@
    "sig": "9w+p10LAS5TXNqc+UypRfFoExnqAiBmpoUiAdqICDXw9iISvmYn2JzhN30LhfEqsgRPxRWjL3G3dk7EQX6/bDQ=="
   },
   {
+   "key": "craftpip/poimandres",
+   "type": "theme",
+   "id": "poimandres",
+   "name": "Poimandres",
+   "version": "1.0.0",
+   "about": "Based on Poimandres by Paul Henschel (MIT), with softer tones for Paddock.",
+   "file": "poimandres.json",
+   "licence": "MIT",
+   "tags": [
+    "dark"
+   ],
+   "icon": "",
+   "screenshots": [],
+   "needs": "",
+   "may": [],
+   "internet": [],
+   "scripts": {},
+   "why": {},
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "https://github.com/craftpip/paddock",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "25c5982daf8c86ba3cf2a87068f3beadb94b4b26f2d9568210db1e4226792d01",
+     "size": 260
+    },
+    {
+     "path": "poimandres.json",
+     "sha256": "d98ba08d76b24f0eb13403072e899cc033fce45f73212fe3d5e76037f8d8c165",
+     "size": 711
+    }
+   ],
+   "sig": "ws/Krq1Z8KM+5HFRn/oOwF5vYSsEk4m35G1LSbHCM5jWkBCwB/fHn7UQ1YrlLIT5johUoQLEpW7szzM1xoZbDw=="
+  },
+  {
    "key": "craftpip/quick-prompts",
    "type": "plugin",
    "id": "quick-prompts",
@@ -2302,6 +2396,76 @@
     }
    ],
    "sig": "3ZIWCC0t70yYiaqg2eQhCBtA+Ht4l+NSOu0Rg83mB+iOQmy4/GnXoqOD3SBgpZtGjgGjl/8GsWKqGhRpR2aRCA=="
+  },
+  {
+   "key": "craftpip/ration",
+   "type": "plugin",
+   "id": "ration",
+   "name": "Ration",
+   "version": "2.8.1",
+   "about": "What is left of your AI limits on all devices, and how to use each one up by its reset.",
+   "file": "ration.js",
+   "licence": "MIT",
+   "tags": [
+    "limits",
+    "usage"
+   ],
+   "icon": "",
+   "screenshots": [
+    "screenshot.webp"
+   ],
+   "needs": "",
+   "may": [
+    "devices",
+    "run",
+    "answer"
+   ],
+   "internet": [],
+   "scripts": {
+    "read": {
+     "about": "Reads what your AI agents have used and what is left of their limits, and writes a short summary for agents that ask",
+     "every": 300,
+     "timeout": 120,
+     "with": "python3"
+    }
+   },
+   "why": {
+    "devices": "It names your devices beside their limits.",
+    "run": "Its reader gets token counts and limits from your agents on the devices you tick.",
+    "answer": "Your agents can ask it what is left before a big task."
+   },
+   "author": {
+    "login": "craftpip",
+    "name": "Paddock"
+   },
+   "repo": "",
+   "commit": "",
+   "published": "2027-01-01",
+   "reviewed": "2027-01-01",
+   "featured": false,
+   "files": [
+    {
+     "path": "LICENSE",
+     "sha256": "a513b0777ba2915fa2a4511c055a6116459bf8f6b9f8b79b86e74583791dbba2",
+     "size": 1065
+    },
+    {
+     "path": "paddock.json",
+     "sha256": "ca280a4fa86d588e1ce7eecc09979cb50275e74c4adbcb1fb61edee312cb6b5e",
+     "size": 550
+    },
+    {
+     "path": "ration.js",
+     "sha256": "c00b02bd1868e37a6a94775386c26fc075f7615e261dba8539106bfe47ba14cd",
+     "size": 101812
+    },
+    {
+     "path": "screenshot.webp",
+     "sha256": "f09fe67e4375162d333e3a2b6514baac57eb76270a68e745a9d3c8dd8489322f",
+     "size": 42648
+    }
+   ],
+   "sig": "UhwFa/Y4GoT/QMFFAyHlbJtoFK54hn2p+zMBUNK9pm5LaL8KBaT3oXhLQ1q+7qq+br7cVx4i4na07Q+3WLNRBw=="
   },
   {
    "key": "craftpip/rosepine",

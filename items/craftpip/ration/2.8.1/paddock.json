@@ -1,0 +1,22 @@
+{
+ "paddock": 1,
+ "type": "plugin",
+ "id": "ration",
+ "name": "Ration",
+ "version": "2.8.1",
+ "about": "What is left of your AI limits on all devices, and how to use each one up by its reset.",
+ "file": "ration.js",
+ "licence": "MIT",
+ "tags": [
+  "limits",
+  "usage"
+ ],
+ "why": {
+  "devices": "It names your devices beside their limits.",
+  "run": "Its reader gets token counts and limits from your agents on the devices you tick.",
+  "answer": "Your agents can ask it what is left before a big task."
+ },
+ "screenshots": [
+  "screenshot.webp"
+ ]
+}
