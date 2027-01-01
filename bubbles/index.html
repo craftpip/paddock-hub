@@ -14,17 +14,18 @@
 <script src="../js/shade.js"></script>
 </head>
 <body data-type="bubble">
-<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../"><img src="../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../themes/">Themes</a><a href="../bubbles/" aria-current="page">Bubbles</a><a href="../effects/">Effects</a><a href="../plugins/">Plugins</a><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar" id="bar"><button type="button" class="ic needsJs" id="menu" aria-label="Menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a class="name" href="../"><img src="../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><nav class="links" aria-label="Main"><a href="../themes/">Themes</a><a href="../bubbles/" aria-current="page">Bubbles</a><a href="../effects/">Effects</a><a href="../plugins/">Plugins</a><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/">Publish</a></nav><button type="button" class="find0 needsJs" id="finder" aria-haspopup="dialog" aria-label="Search the docs and the items" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.300 15.300L20.500 20.500"/></svg><span>Search</span><kbd>/</kbd></button><button type="button" class="ic needsJs" id="shade" aria-label="Dark or light"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500a8.500 8.500 0 1 0 0 17z"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17" class="line"/></svg></button></header>
+<main id="main" tabindex="-1">
+<div class="hero"><div class="in">
 <div class="say"><h1>Bubbles</h1><p class="lead">What you look at while you talk with an agent. They move with the voice, and look different from the side, from above and from below.</p></div>
-</div></header>
-<main>
-<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../docs/">docs</a> and the listing itself, <a href="../index.json">index.json</a>, can be read.</p></noscript>
+</div></div><noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../docs/">docs</a> and the listing itself, <a href="../index.json">index.json</a>, can be read.</p></noscript>
 
 <div class="in"><form class="tools" role="search"><input type="search" id="q" placeholder="Search bubbles" aria-label="Search bubbles" autocomplete="off" spellcheck="false"><select id="sort" aria-label="Order"><option value="new">Newest first</option><option value="name">By name</option></select><a class="btn" href="../make/bubble/">Make a bubble</a></form>
 <div class="tagRow" id="tags" role="group" aria-label="Tags" hidden></div><p id="found" role="status"></p><div class="grid wide" id="grid"></div></div>
 
 </main>
-<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../docs/safe/">Running it safely</a></div></footer>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/">Publish</a><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../docs/safe/">Running it safely</a></div></footer>
 <script type="module" src="../js/page.js"></script><script type="module" src="../js/browse.js"></script>
 </body>
 </html>

@@ -1,12 +1,14 @@
-# Bubbles
-about: The voice bubble as a file: flat shapes, and how they move with the voice, the phone and the time.
+# The bubble file
+about: Shapes, movement, states and limits of a voice bubble.
+group: Reference
+updated: 2027-01-02
 
-The bubble is what you look at while you talk with an agent. The [bubble maker](../../make/bubble/) has it all with sliders, and shows the result at once.
+The bubble is what you look at while you talk with an agent. New to this? Begin with [your first bubble](../first-bubble/), or with the [bubble maker](../../make/bubble/), which has it all with sliders.
 
 A bubble is a file with shapes, never code. So the page and the apps can draw the same one, and it can do no harm.
 
 ## The file
-```json
+```json buoy.json
 { "bubble": 1, "back": "raise", "layers": [
   { "shape": "water", "at": [0, 0.3], "waves": [{ "high": 0.06, "long": 1.7, "speed": 0.4 }], "fill": "accent",
     "move": { "y": [{ "by": "level", "times": -0.4 }] } },
@@ -52,7 +54,35 @@ With `wave` it goes back and forth: `times * sin(2π * (input / wave + phase))`.
 - Muted and “not ready” are always shown by Paddock itself, over any bubble. You can’t hide them, and needn’t draw them.
 
 ## Limits
-At most 40 layers and 64 KB. It is drawn at most 30 times a second. Points and places are -10 to 10, `r` 0 to 10, `width` 0 to 2, `times` -1000 to 1000, `wave` 0.05 to 3600 seconds, `high` 0 to 2, `long` 0.05 to 20, `speed` -10 to 10.
+| What | Limit |
+|---|---|
+| Layers | 1 to 40 |
+| The file | 64 KB |
+| Points of a `path` | 2 to 64 |
+| `waves` in a `water` | Up to 3 |
+| Terms in each list of `move` | Up to 4 |
+| Points and places | -10 to 10 |
+| `r` | 0 to 10 |
+| `width` | 0 to 2 |
+| `alpha`, and each side in `seen` | 0 to 1 |
+| `times` | -1000 to 1000 |
+| `wave` | 0.05 to 3600 |
+| `phase` | 0 to 1, only together with `wave` |
+| `high`, `long`, `speed` | 0 to 2, 0.05 to 20, -10 to 10 |
+
+It is drawn at most 30 times a second.
+
+## When something is wrong
+Paddock counts the layers from 1, the one at the back.
+
+| Message | What to do |
+|---|---|
+| The bubble’s “back” must be the name of a page colour, or #rrggbb. | `back` can’t be left out |
+| Layer 2: it needs “fill” or “line”. | Without a colour it can’t be seen |
+| Layer 2: a path needs 2 to 64 “points”, each two numbers. | Each point is `[x, y]` |
+| Layer 2: water needs “at”: 0 and the height of its surface. | The first number is always 0 |
+| Layer 2: “phase” goes with “wave”. | Add `wave`, or take `phase` out |
+| Nothing moves with the voice: use “level” or “travel” somewhere. | Only a hint, from the maker and the Hub |
 
 ## Make it clear
 - One has to see at a glance whether it listens, works or speaks. Give each state something of its own.

@@ -2,8 +2,10 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs'; import { dirname, join } from 'node:path'; import { ROOT } from './chrome.js'; import config from '../config.js';
 const read = (p) => readFileSync(join(ROOT, p), 'utf8'), write = (p, t) => { mkdirSync(dirname(join(ROOT, p)), { recursive: true }); writeFileSync(join(ROOT, p), t); }; const esc = (t) => t.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt()};`);
 const program = config.program ? new URL(config.program).origin : ''; const LINKS = [['themes', 'Themes'], ['bubbles', 'Bubbles'], ['effects', 'Effects'], ['plugins', 'Plugins'], ['make', 'Make'], ['docs', 'Docs'], ['publish', 'Publish']];
+const icon = (...d) => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.map((x, i) => `<path d="${x}"${i ? ' class="line"' : ''}/>`).join('')}</svg>`;
 export function page({ path, title, about, body, scripts = [], type = '', head = '', text = '' }) {
   const up = '../'.repeat(path.split('/').length - 1) || './', here = path.split('/')[0]; const root = path === '404.html' ? `${new URL(config.site).pathname.replace(/\/$/, '')}/` : up;
+  const twice = `${body.top || ''}${body.main}`.match(/ id="[^"]+"/g)?.find((x, n, l) => l.indexOf(x) !== n || / id="(bar|menu|finder|shade|main|hubToast|found0|hubSearch)"/.test(x)); if (twice) throw new Error(`${path}:${twice} is there twice.`);
   write(path, `<!doctype html>
 <html lang="en">
 <head>
@@ -20,17 +22,17 @@ export function page({ path, title, about, body, scripts = [], type = '', head =
 <script src="${root}js/shade.js"></script>
 </head>
 <body${type ? ` data-type="${type}"` : ''}>
-<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="${root}"><img src="${root}img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links">${LINKS.map(([p, n]) => `<a href="${root}${p}/"${p === here ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</div><button type="button" id="shade">Light</button></nav>
-{top}</div></header>
-<main>
-<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="${root}docs/">docs</a> and the listing itself, <a href="${root}index.json">index.json</a>, can be read.</p></noscript>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar" id="bar"><button type="button" class="ic needsJs" id="menu" aria-label="Menu" aria-haspopup="dialog">${icon('M3 6h18M3 12h18M3 18h18')}</button><a class="name" href="${root}"><img src="${root}img/icon.png" width="26" height="26" alt="">Paddock Hub</a><nav class="links" aria-label="Main">${LINKS.map(([p, n]) => `<a href="${root}${p}/"${p === here ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav><button type="button" class="find0 needsJs" id="finder" aria-haspopup="dialog" aria-label="Search the docs and the items" aria-keyshortcuts="/">${icon('M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.300 15.300L20.500 20.500')}<span>Search</span><kbd>/</kbd></button><button type="button" class="ic needsJs" id="shade" aria-label="Dark or light">${icon('M12 3.500a8.500 8.500 0 1 0 0 17z', 'M12 3.500a8.500 8.500 0 0 1 0 17')}</button></header>
+<main id="main" tabindex="-1">
+${body.top ? `<div class="hero"><div class="in">\n${body.top}</div></div>` : ''}<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="${root}docs/">docs</a> and the listing itself, <a href="${root}index.json">index.json</a>, can be read.</p></noscript>
 {main}
 </main>
-<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="${config.paddock}">Paddock on GitHub</a><a href="${config.repo}">The Hub on GitHub</a><a href="${root}docs/safe/">Running it safely</a></div></footer>
+<footer><div class="in"><span>Everything on the Hub is free.</span>${LINKS.slice(4).map(([p, n]) => `<a href="${root}${p}/">${n}</a>`).join('')}<a data-support hidden>Support Paddock</a><a href="${config.paddock}">Paddock on GitHub</a><a href="${config.repo}">The Hub on GitHub</a><a href="${root}docs/safe/">Running it safely</a></div></footer>
 <script type="module" src="${root}js/page.js"></script>${scripts.map((s) => `<script type="module" src="${root}js/${s}.js"></script>`).join('')}
 </body>
 </html>
-`.replace('{top}', () => (body.top || '').replaceAll('{root}', root)).replace('{main}', () => body.main.replaceAll('{root}', root)));
+`.replace('{main}', () => body.main).replaceAll('{root}', root));
 }
 /** src/pages/*.html: a first comment with { path, title, about, scripts, type } in JSON, then the top, a line with <!-- main -->, and the rest. */
 const split = (t) => { const m = /^<!--\s*(\{[\s\S]*?\})\s*-->\n/.exec(t); const rest = t.slice(m[0].length), at = rest.indexOf('<!-- main -->'); return { ...JSON.parse(m[1]), body: { top: at < 0 ? '' : rest.slice(0, at), main: at < 0 ? rest : rest.slice(at + 13) } }; };

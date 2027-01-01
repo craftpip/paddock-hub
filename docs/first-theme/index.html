@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Your first theme: Paddock docs</title>
+<meta name="description" content="From an empty folder to your own colours in Paddock, in about 40 lines of JSON.">
+<meta name="theme-color" content="#e98b62">
+<meta property="og:title" content="Your first theme: Paddock docs"><meta property="og:description" content="From an empty folder to your own colours in Paddock, in about 40 lines of JSON."><meta property="og:url" content="https://paddock.prrr.in/hub/docs/first-theme/">
+<link rel="icon" href="../../img/icon.png">
+<link rel="alternate" type="text/plain" href="index.txt">
+<link rel="preload" href="../../font/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/window.css"><link rel="stylesheet" href="../../css/hub.css"><link rel="preload" href="../../font/geist-mono.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../css/docs.css">
+<script src="../../js/shade.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar" id="bar"><button type="button" class="ic needsJs" id="menu" aria-label="Menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a class="name" href="../../"><img src="../../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><nav class="links" aria-label="Main"><a href="../../themes/">Themes</a><a href="../../bubbles/">Bubbles</a><a href="../../effects/">Effects</a><a href="../../plugins/">Plugins</a><a href="../../make/">Make</a><a href="../../docs/" aria-current="page">Docs</a><a href="../../publish/">Publish</a></nav><button type="button" class="find0 needsJs" id="finder" aria-haspopup="dialog" aria-label="Search the docs and the items" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.300 15.300L20.500 20.500"/></svg><span>Search</span><kbd>/</kbd></button><button type="button" class="ic needsJs" id="shade" aria-label="Dark or light"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500a8.500 8.500 0 1 0 0 17z"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17" class="line"/></svg></button></header>
+<main id="main" tabindex="-1">
+<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../../docs/">docs</a> and the listing itself, <a href="../../index.json">index.json</a>, can be read.</p></noscript>
+<div class="docs"><div class="side"><nav class="docNav" aria-label="Docs"><p id="g0">Use Paddock</p><ul aria-labelledby="g0"><li><a href="../../docs/">Overview</a></li><li><a href="../../docs/start/">Using Paddock</a></li><li><a href="../../docs/agents/">Working with agents</a></li><li><a href="../../docs/safe/">Running it safely</a></li><li><a href="../../docs/new/">What’s new</a></li></ul><p id="g1">The Hub</p><ul aria-labelledby="g1"><li><a href="../../docs/hub/">What the Hub is</a></li><li><a href="../../docs/install/">Install, update and remove</a></li></ul><p id="g2">Make your own</p><ul aria-labelledby="g2"><li><a href="../../docs/first-theme/" aria-current="page">Your first theme</a></li><li><a href="../../docs/first-effect/">Your first effect</a></li><li><a href="../../docs/first-bubble/">Your first bubble</a></li><li><a href="../../docs/first-plugin/">Your first plugin</a></li><li><a href="../../docs/testing/">Testing at home</a></li></ul><p id="g3">Share it</p><ul aria-labelledby="g3"><li><a href="../../docs/sharing/">Sharing on the Hub</a></li><li><a href="../../docs/review/">How review works</a></li></ul><p id="g4">Reference</p><ul aria-labelledby="g4"><li><a href="../../docs/paddock-json/">paddock.json</a></li><li><a href="../../docs/themes/">The theme file</a></li><li><a href="../../docs/effects/">The effect file</a></li><li><a href="../../docs/bubbles/">The bubble file</a></li><li><a href="../../docs/permissions/">Permissions</a></li><li><a href="../../docs/api/">The plugin API</a></li><li><a href="../../docs/scripts/">Scripts and jobs</a></li><li><a href="../../docs/plugins/">The plugin guide</a></li></ul><p id="g5">Help</p><ul aria-labelledby="g5"><li><a href="../../docs/faq/">Questions and answers</a></li><li><a href="../../docs/troubleshooting/">Troubleshooting</a></li></ul></nav></div>
+<article><nav class="crumbs" aria-label="Where you are"><ol><li><a href="../../">Paddock Hub</a></li><li><a href="../../docs/">Docs</a></li><li>Make your own</li><li><span aria-current="page">Your first theme</span></li></ol></nav>
+<h1>Your first theme</h1>
+<p class="lead">From an empty folder to your own colours in Paddock, in about 40 lines of JSON.</p>
+<div class="box first" role="note"><p><strong>What you need first:</strong> a text editor, and a folder on a device that Paddock knows. To see it in Paddock itself you need the next version; the <a href="../../make/theme/">theme maker</a> shows it now.</p></div>
+<details class="onPage"><summary>On this page</summary><nav class="toc" aria-label="On this page"><ul><li><a href="#1-make-the-folder">1. Make the folder</a></li><li><a href="#2-write-the-colours">2. Write the colours</a></li><li><a href="#3-say-what-it-is">3. Say what it is</a></li><li><a href="#4-look-at-it">4. Look at it</a></li><li><a href="#5-add-it-to-paddock">5. Add it to Paddock</a></li><li><a href="#6-change-it">6. Change it</a></li><li><a href="#next">Next</a></li></ul></nav></details>
+<p>You will make a theme called Saddle room: warm, dark brown with a brass accent. In the end you have a folder with two files that Paddock can install and the Hub can list.</p>
+<div class="box tip" role="note"><p><strong>Tip:</strong> The <a href="../../make/theme/">theme maker</a> makes the same two files with colour pickers. Writing them by hand once shows you what is in them.</p></div>
+<div class="h"><h2 id="1-make-the-folder">1. Make the folder</h2><a href="#1-make-the-folder" aria-label="Link to “1. Make the folder”">#</a></div>
+<div class="code"><div class="codeTop"><span>Terminal</span><button type="button" class="copy needsJs">Copy</button></div><pre tabindex="0"><code>mkdir ~/saddle-room</code></pre></div>
+<div class="h"><h2 id="2-write-the-colours">2. Write the colours</h2><a href="#2-write-the-colours" aria-label="Link to “2. Write the colours”">#</a></div>
+<p>A theme has 12 colours for the page and 16 for the terminal. Each is written as <code>#rrggbb</code>. Save this in the folder:</p>
+<div class="code"><div class="codeTop"><span>saddle-room.json</span><button type="button" class="copy needsJs" aria-label="Copy saddle-room.json">Copy</button></div><pre tabindex="0"><code>{
+  &#34;theme&#34;: 1,
+  &#34;kind&#34;: &#34;dark&#34;,
+  &#34;page&#34;: {
+    &#34;bg&#34;: &#34;#1a1512&#34;, &#34;side&#34;: &#34;#15110e&#34;, &#34;bar&#34;: &#34;#221b17&#34;, &#34;raise&#34;: &#34;#30261f&#34;, &#34;line&#34;: &#34;#43352b&#34;,
+    &#34;text&#34;: &#34;#efe4d6&#34;, &#34;soft&#34;: &#34;#cbbba8&#34;, &#34;muted&#34;: &#34;#a8957f&#34;,
+    &#34;accent&#34;: &#34;#d9a441&#34;, &#34;good&#34;: &#34;#9dbb6f&#34;, &#34;warn&#34;: &#34;#e6c07a&#34;, &#34;bad&#34;: &#34;#e8836b&#34;
+  },
+  &#34;term&#34;: {
+    &#34;black&#34;: &#34;#3a2e26&#34;, &#34;red&#34;: &#34;#e8836b&#34;, &#34;green&#34;: &#34;#9dbb6f&#34;, &#34;yellow&#34;: &#34;#e0b75c&#34;,
+    &#34;blue&#34;: &#34;#86aecb&#34;, &#34;magenta&#34;: &#34;#cf9bb5&#34;, &#34;cyan&#34;: &#34;#7fc0ab&#34;, &#34;white&#34;: &#34;#d8c9b6&#34;,
+    &#34;brightBlack&#34;: &#34;#8c7a68&#34;, &#34;brightRed&#34;: &#34;#f2a08c&#34;, &#34;brightGreen&#34;: &#34;#b6d08c&#34;, &#34;brightYellow&#34;: &#34;#eed08a&#34;,
+    &#34;brightBlue&#34;: &#34;#a8c8df&#34;, &#34;brightMagenta&#34;: &#34;#e0b8cb&#34;, &#34;brightCyan&#34;: &#34;#a1d6c5&#34;, &#34;brightWhite&#34;: &#34;#f7efe4&#34;
+  }
+}</code></pre></div>
+<p>Three things are easy to get wrong:</p>
+<ul><li><code>theme</code> is the number of the format, and always 1. It isn’t your version.</li><li><code>kind</code> is <code>dark</code> or <code>light</code>, and the background has to fit it.</li><li>All 28 names have to be there, and no others. What each is for is in the <a href="../themes/">theme file</a>.</li></ul>
+<div class="h"><h2 id="3-say-what-it-is">3. Say what it is</h2><a href="#3-say-what-it-is" aria-label="Link to “3. Say what it is”">#</a></div>
+<p>Every item has a <code>paddock.json</code> beside it:</p>
+<div class="code"><div class="codeTop"><span>paddock.json</span><button type="button" class="copy needsJs" aria-label="Copy paddock.json">Copy</button></div><pre tabindex="0"><code>{
+  &#34;paddock&#34;: 1,
+  &#34;type&#34;: &#34;theme&#34;,
+  &#34;id&#34;: &#34;saddle-room&#34;,
+  &#34;name&#34;: &#34;Saddle room&#34;,
+  &#34;version&#34;: &#34;1.0.0&#34;,
+  &#34;about&#34;: &#34;Warm, dark brown, with a brass accent.&#34;,
+  &#34;file&#34;: &#34;saddle-room.json&#34;,
+  &#34;licence&#34;: &#34;MIT&#34;,
+  &#34;tags&#34;: [&#34;dark&#34;, &#34;warm&#34;]
+}</code></pre></div>
+<p><code>id</code> is the name Paddock knows the theme by. Pick it well: it never changes. All the fields are in the <a href="../paddock-json/">paddock.json reference</a>.</p>
+<div class="h"><h2 id="4-look-at-it">4. Look at it</h2><a href="#4-look-at-it" aria-label="Link to “4. Look at it”">#</a></div>
+<ol><li>Open the <a href="../../make/theme/">theme maker</a> and press <strong>Open a file</strong>. Choose <code>saddle-room.json</code>.</li><li>You see Paddock in your colours. Under <strong>Checks</strong> it says what can’t be read well.</li></ol>
+<p>Try a mistake: give <code>muted</code> the colour <code>#5f5347</code>. The check then says:</p>
+<div class="code"><div class="codeTop"><span>Text</span><button type="button" class="copy needsJs">Copy</button></div><pre tabindex="0"><code>“muted” is 2.4:1 on “bg”. It needs 4.5:1.</code></pre></div>
+<p>That is the contrast between two colours. 1:1 is the same colour, 21:1 is black on white. The maker offers the nearest colour that passes.</p>
+<div class="h"><h2 id="5-add-it-to-paddock">5. Add it to Paddock</h2><a href="#5-add-it-to-paddock" aria-label="Link to “5. Add it to Paddock”">#</a></div>
+<ol><li>Open <strong>Settings</strong>, <strong>Look</strong>, <strong>Paddock Hub</strong>, then <strong>Installed</strong>.</li><li>Under <strong>Install your own</strong>, type <code>~/saddle-room</code> and choose the device the folder is on.</li><li>Press <strong>Install</strong>, say yes, then press <strong>Use</strong>.</li></ol>
+<p>Your Paddock is brown now, on all your devices.</p>
+<div class="h"><h2 id="6-change-it">6. Change it</h2><a href="#6-change-it" aria-label="Link to “6. Change it”">#</a></div>
+<ol><li>Change a colour in <code>saddle-room.json</code>.</li><li>Give <code>version</code> in <code>paddock.json</code> a higher number, such as <code>1.0.1</code>.</li><li>Open the theme in <strong>Installed</strong> and press <strong>Update</strong>.</li></ol>
+<div class="box says" role="note"><p><strong>Note:</strong> Paddock itself installs a theme whose colours are hard to read: it is your eyes. The Hub doesn’t list one. The limits are under <a href="../themes/#what-the-hub-checks">what the Hub checks</a>.</p></div>
+<div class="h"><h2 id="next">Next</h2><a href="#next" aria-label="Link to “Next”">#</a></div>
+<ul><li><a href="../sharing/">Share it on the Hub</a></li><li><a href="../themes/">The theme file</a>, with what each colour is for</li></ul>
+<nav class="pager" aria-label="Previous and next page"><a href="../../docs/install/"><small>Previous</small><b>Install, update and remove</b></a><a class="next" href="../../docs/first-effect/"><small>Next</small><b>Your first effect</b></a></nav>
+<p class="last"><span>Last updated <time datetime="2027-01-02">2 January 2027</time></span><a href="index.txt">This page as plain text</a><a href="https://github.com/craftpip/paddock-hub/issues/new?title=Docs%3A%20Your%20first%20theme">Report a mistake</a></p></article>
+<aside class="right"><nav class="toc" id="toc" aria-labelledby="tocName"><p id="tocName">On this page</p><ul><li><a href="#1-make-the-folder">1. Make the folder</a></li><li><a href="#2-write-the-colours">2. Write the colours</a></li><li><a href="#3-say-what-it-is">3. Say what it is</a></li><li><a href="#4-look-at-it">4. Look at it</a></li><li><a href="#5-add-it-to-paddock">5. Add it to Paddock</a></li><li><a href="#6-change-it">6. Change it</a></li><li><a href="#next">Next</a></li></ul></nav></aside></div>
+</main>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a href="../../make/">Make</a><a href="../../docs/">Docs</a><a href="../../publish/">Publish</a><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../../docs/safe/">Running it safely</a></div></footer>
+<script type="module" src="../../js/page.js"></script><script type="module" src="../../js/docs.js"></script>
+</body>
+</html>

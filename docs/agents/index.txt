@@ -2,22 +2,24 @@
 
 Agents in Paddock can find each other, share a task list, open other agents and make pages for you.
 
+What you need first: Paddock, and at least one coding agent on a device. [Using Paddock](../start/) has the steps.
+
 Paddock is also an MCP server. An agent that is connected to it gets tools for working with the other tabs. MCP is the way coding agents reach tools outside themselves.
 
 ## Connect them
 1. On the machine Paddock runs on, put a key in `~/.config/paddock/env`, and restart Paddock. Without a key this is off.
 
-```sh
-(umask 077; echo "PADDOCK_MCP_KEY=$(openssl rand -hex 32)" >> ~/.config/paddock/env)
-systemctl --user restart paddock
-```
+   ```sh
+   (umask 077; echo "PADDOCK_MCP_KEY=$(openssl rand -hex 32)" >> ~/.config/paddock/env)
+   systemctl --user restart paddock
+   ```
 
 2. Open **Settings**, **MCP**, **Servers**. Tap a device and press **Dock** for one agent, or **Dock all agents**. **Dock on all devices** does everything at once.
 3. Start the agents that are open again, so that they see it.
 
 Docking gives an agent Paddock’s tools and a short text on how to use them. **Undock** takes both back. It works for Claude, Codex, opencode, Gemini, Antigravity and Hermes.
 
-The key lets whoever has it run anything on your devices. Keep it like a password.
+> Warning: The key lets whoever has it run anything on your devices. Keep it like a password.
 
 ## What they can do then
 | Tools | What for |

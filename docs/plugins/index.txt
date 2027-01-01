@@ -1,14 +1,12 @@
-# Plugins
+# The plugin guide
 
-Everything a plugin can do: the header, permissions, scripts, storage, notifications and limits.
+The guide that comes with Paddock, on one page: made to be given to a coding agent.
 
-A plugin adds something to Paddock: a panel, a command, a line in the status bar, or a script that runs on your devices. It is one JavaScript file.
+This is the guide as Paddock itself has it. It is all an agent needs: give it the address of [this page as text](index.txt) and say what you want.
 
-You can also let a coding agent write it. Give it the address of [this page as text](index.txt) and say what you want. The three [starter plugins](../../plugins/) are short, and good to read first.
+To look something up yourself, these are easier: [the plugin API](../api/), [permissions](../permissions/) and [scripts and jobs](../scripts/).
 
-Ready? [Share it on the Hub](../sharing/). There a plugin needs a sentence on why, for each permission it asks for. New plugins should have `"api": 2`.
-
-The rest of this page is the guide that comes with Paddock.
+> Note: A plugin’s code is a plain script, not a module. Where an example below has `await` on a line of its own, put it in an `async` function.
 
 Paddock shows terminals, with coding agents in them, on all of the user's devices as tabs in one page. A plugin adds something to it. It is one JavaScript file, with no build step and no imports. It can bring scripts that Paddock runs on the user's devices.
 
@@ -44,7 +42,7 @@ It begins with this comment, in valid JSON:
 The code runs in a sandboxed page of its own. It can't reach Paddock's page, cookies, `localStorage` or the home network. `document.body` is the plugin's panel, a tab in Paddock's right sidebar: put its interface there. Everything goes through `paddock`:
 
 ```js
-// A command, found in Open tabs (Ctrl+P). It also works on a phone.
+// A command: in the sidebar under Plugins, and found when searching Open tabs (Ctrl+P). It also works on a phone.
 paddock.command({ id: 'hi', title: 'Say hello', hint: 'Shown beside it', run: () => paddock.toast('Hello') });
 
 // Text in the status bar, on computers. `run` makes it a button. set() changes it, remove() takes it away; the others return the same.

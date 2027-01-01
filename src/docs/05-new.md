@@ -1,5 +1,7 @@
 # What’s new
 about: The changes in Paddock, the latest first.
+group: Use Paddock
+updated: 2027-01-01
 
 ## Coming in the next version
 These are finished or nearly so, and not in the public version yet:

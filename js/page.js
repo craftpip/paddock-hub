@@ -2,10 +2,16 @@
 import config from '../config.js'; import { el } from './draw.js';
 export { config, el }; export const $ = (id) => document.getElementById(id); export const ROOT = new URL('..', import.meta.url);
 const light = matchMedia('(prefers-color-scheme:light)'); export const shade = () => document.documentElement.dataset.shade || (light.matches ? 'light' : 'dark');
-const button = $('shade'); const name = () => { const to = shade() === 'dark' ? 'light' : 'dark'; button.textContent = to === 'light' ? 'Light' : 'Dark'; button.ariaLabel = `Make this page ${to}`; };
+const button = $('shade'); const name = () => { button.ariaLabel = `Make this page ${shade() === 'dark' ? 'light' : 'dark'}`; button.title = button.ariaLabel; };
 if (button) { name(); light.addEventListener('change', name); button.onclick = () => { const to = shade() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.shade = to; try { localStorage.setItem('hubShade', to); } catch { /* until it is closed */ } name(); document.dispatchEvent(new Event('shade')); }; }
 export const https = (u, host = '') => { try { const x = new URL(u); return x.protocol === 'https:' && !x.username && (!host || x.hostname === host) ? x.href : ''; } catch { return ''; } };
-for (const here of document.querySelectorAll('.links [aria-current], .docNav [aria-current]')) { const row = here.closest('.links, ul'); row.scrollLeft = here.offsetLeft - 60; } // on a phone the row is wider than the page
+// The bar on a narrow screen: the menu is the same links again, and in the docs the list of pages.
+let sheet = null; if ($('menu')) $('menu').onclick = () => {
+  if (!sheet) { sheet = el('dialog', { className: 'sheet', ariaLabel: 'Menu' }, el('div', { className: 'sheetTop' }, el('button', { type: 'button', className: 'ic', ariaLabel: 'Close the menu', onclick: () => sheet.close() }, $('menu').firstElementChild.cloneNode(true)), 'Menu')); const links = document.querySelector('.bar .links').cloneNode(true), docs = document.querySelector('.docNav')?.cloneNode(true); for (const e of docs?.querySelectorAll('[id]') || []) e.id += 'm'; for (const e of docs?.querySelectorAll('[aria-labelledby]') || []) e.setAttribute('aria-labelledby', `${e.getAttribute('aria-labelledby')}m`); sheet.append(links, ...(docs ? [docs] : [])); sheet.onclick = (e) => { if (e.target === sheet || e.target.closest('a')) sheet.close(); }; document.body.append(sheet); }
+  sheet.showModal(); sheet.querySelector('.docNav [aria-current]')?.scrollIntoView({ block: 'center' });
+};
+const find = () => import('./search.js').then((s) => s.open(), () => toast('The search can’t be loaded just now')); if ($('finder')) $('finder').onclick = find;
+addEventListener('keydown', (e) => { if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !document.querySelector('dialog[open]') && !e.target.closest?.('input, textarea, select, [contenteditable]')) { e.preventDefault(); find(); } });
 for (const a of document.querySelectorAll('[data-support]')) { const to = https(config.sponsor); if (to) { a.href = to; a.hidden = false; } }
 
 /** The hub program’s address without a last slash, or nothing. Only https, or this computer while it is being built. */
@@ -16,6 +22,6 @@ export const fileOf = (i, path) => new URL(`items/${i.key}/${i.version}/${path.s
 export const pageOf = (i) => new URL(`item/?i=${i.key}`, ROOT).href;
 export const pictureOf = (i) => (i.type === 'plugin' ? i.screenshots[0] || i.icon : 'preview.webp');
 export const authorOf = (i) => i.author.name || i.author.login;
-export const toast = (t) => { let e = $('toast'); if (!e) { e = el('div', { id: 'toast', role: 'status' }); document.body.append(e); } e.textContent = t; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { e.hidden = true; }, 2200); };
+export const toast = (t) => { let e = $('hubToast'); if (!e) { e = el('div', { id: 'hubToast', role: 'status' }); document.body.append(e); } e.textContent = t; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { e.hidden = true; }, 2200); };
 export const copy = async (t, say = 'Copied') => { try { await navigator.clipboard.writeText(t); toast(say); } catch { toast('Your browser didn’t allow copying'); } };
 export const failed = (box, e) => box.replaceChildren(el('p', { className: 'note', textContent: e?.message || 'This couldn’t be loaded.' }));

@@ -1,5 +1,8 @@
 # Using Paddock
 about: Install Paddock, add your devices, and find your way around.
+group: Use Paddock
+updated: 2027-01-02
+first: a Linux machine that is always on, and the SSH login of your other computers.
 
 ## Install it
 You need one Linux machine that is always on, with systemd, `tmux`, `ssh` and `curl`. The server is built there, which needs [Rust](https://rustup.rs) 1.89 or newer, a C compiler, and Node with npm. Once it is built, it needs none of these three.
@@ -25,6 +28,9 @@ Press `+`, then go down the window: the device, the project, and what to open. A
 - Click a name for a new session. **Continue** goes back to the last one.
 - **Model** starts the agent with a model you pick.
 - **Full permissions** starts it with its own flag for never asking before it acts. The tab then shows FULL. It is off again each time the window opens.
+
+> Warning: With full permissions an agent changes and deletes files, and runs programs, without asking. Use it only where you can afford a mistake.
+
 
 Sessions run in tmux on the device. They go on when you close the browser, change to another device or restart Paddock. A reboot of the device ends them.
 
@@ -54,7 +60,9 @@ These work in the installed app. In a browser window, the browser keeps some of 
 | `Ctrl+/` | All the shortcuts |
 
 ## Make it look as you like
-**Settings**, **Look** has the theme, font, wallpaper and effects. Paddock brings 50 themes: 32 dark ones and 18 light ones. More are on the [Hub](../../), which is in **Settings**, **Look**, **Paddock Hub**.
+**Settings**, **Look** has the theme, font, wallpaper and effects. Paddock brings 50 themes: 32 dark ones and 18 light ones. More are on the Hub: [how to install them](../install/).
+
+{{not-yet}}
 
 ## Talk instead of typing
 Voice needs one program of your own, [Lipi](https://github.com/craftpip/lipi), with its server on. It writes down what you say and speaks the answers. Connect it in **Settings**, **Voice**. Then tap the microphone beside the tabs: what you say is sent when you have finished, the agent answers aloud, and it listens again.

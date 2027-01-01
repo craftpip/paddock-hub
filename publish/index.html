@@ -14,11 +14,12 @@
 <script src="../js/shade.js"></script>
 </head>
 <body>
-<header class="top"><div class="in"><nav aria-label="Main"><a class="name" href="../"><img src="../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><div class="links"><a href="../themes/">Themes</a><a href="../bubbles/">Bubbles</a><a href="../effects/">Effects</a><a href="../plugins/">Plugins</a><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/" aria-current="page">Publish</a></div><button type="button" id="shade">Light</button></nav>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar" id="bar"><button type="button" class="ic needsJs" id="menu" aria-label="Menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a class="name" href="../"><img src="../img/icon.png" width="26" height="26" alt="">Paddock Hub</a><nav class="links" aria-label="Main"><a href="../themes/">Themes</a><a href="../bubbles/">Bubbles</a><a href="../effects/">Effects</a><a href="../plugins/">Plugins</a><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/" aria-current="page">Publish</a></nav><button type="button" class="find0 needsJs" id="finder" aria-haspopup="dialog" aria-label="Search the docs and the items" aria-keyshortcuts="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.300 15.300L20.500 20.500"/></svg><span>Search</span><kbd>/</kbd></button><button type="button" class="ic needsJs" id="shade" aria-label="Dark or light"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500a8.500 8.500 0 1 0 0 17z"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17" class="line"/></svg></button></header>
+<main id="main" tabindex="-1">
+<div class="hero"><div class="in">
 <div class="say"><h1>Publish</h1><p class="lead">Share what you made from your own GitHub repo. You give its address; everything else is read from its <b>paddock.json</b>.</p></div>
-</div></header>
-<main>
-<noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../docs/">docs</a> and the listing itself, <a href="../index.json">index.json</a>, can be read.</p></noscript>
+</div></div><noscript><p class="in" style="padding-top:30px">The lists and previews here need JavaScript. Without it, the <a href="../docs/">docs</a> and the listing itself, <a href="../index.json">index.json</a>, can be read.</p></noscript>
 
 <div class="in pub"><div>
 <div class="panel" id="closed" hidden><h2>Publishing opens soon</h2><p>You can’t send anything yet. You can get ready: make your item, try it in Paddock, and put it in a public repo.</p><div class="btns"><a class="btn main" href="../make/">Make something</a><a class="btn" href="../docs/sharing/">What has to be in the repo</a></div></div>
@@ -27,13 +28,13 @@
 <form id="send"><label class="field"><span>The address of your repo</span><input type="text" inputmode="url" id="repo" placeholder="https://github.com/name/repo" autocomplete="off" autocapitalize="off" spellcheck="false"></label><p class="note" style="margin-top:8px">Is the item in a folder of it? Open that folder on GitHub and copy its address.</p><div id="problem" role="alert"></div><p id="sent" role="status"></p><button class="btn main" id="go">Send it for review</button></form></div>
 <section class="part3"><h2>What you sent</h2><ul class="reqs" id="list"></ul></section></div>
 </div><div>
-<h2>How it goes</h2><ol><li>Try the item in Paddock from its folder. <a href="../docs/sharing/">How to do that</a></li><li>Put the folder in a public GitHub repo of your own, with its <code>paddock.json</code>.</li><li>Send the repo’s address here. The Hub checks that the repo is yours and that the files are in order.</li><li>A person looks at it.</li></ol>
+<h2>How it goes</h2><ol><li>Try the item in Paddock from its folder. <a href="../docs/testing/">How to do that</a></li><li>Put the folder in a public GitHub repo of your own, with its <code>paddock.json</code>.</li><li>Send the repo’s address here. The Hub checks that the repo is yours and that the files are in order.</li><li>A person looks at it.</li></ol>
 <section class="part3"><h2>What you see then</h2><ul class="reqs"><li class="req review"><b>In review</b><p>It waits for a person to look at it.</p></li><li class="req published"><b>Published</b><p>It is on the Hub, and everybody can install it.</p></li><li class="req change"><b>Needs a change</b><p>You are told what has to change. Change it, give it a new version number, and send it again.</p></li></ul></section>
 <p class="note part3">A new version of something you published goes the same way. People keep the version they have until the new one is approved.</p>
 </div></div>
 
 </main>
-<footer><div class="in"><span>Everything on the Hub is free.</span><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../docs/safe/">Running it safely</a></div></footer>
+<footer><div class="in"><span>Everything on the Hub is free.</span><a href="../make/">Make</a><a href="../docs/">Docs</a><a href="../publish/">Publish</a><a data-support hidden>Support Paddock</a><a href="https://github.com/craftpip/paddock">Paddock on GitHub</a><a href="https://github.com/craftpip/paddock-hub">The Hub on GitHub</a><a href="../docs/safe/">Running it safely</a></div></footer>
 <script type="module" src="../js/page.js"></script><script type="module" src="../js/publish.js"></script>
 </body>
 </html>
