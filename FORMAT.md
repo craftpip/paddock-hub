@@ -57,7 +57,7 @@ A file with shapes and how they move, never code, so that the page, the Android 
 - `sig`: Ed25519, base64, over this UTF-8 text with `\n` after each line: `paddock-hub-1`, key, version, type, then `<sha256> <path>` for each file, sorted by path. For `removed`: `paddock-hub-removed-1`, key, versions, on, why. The private key stays on the owner's computer in `~/.config/paddock-hub/`, never in a repo, a log or the hub program. Paddock holds the public key.
 - Paddock installs from the Hub only with a right signature and right sha256 of every file. From a folder or a GitHub address it installs unsigned, and says so.
 - `removed`: Paddock warns everybody who has it, and switches it off.
-- The listing's address: `https://hub.paddock.prrr.in/index.json` (not live yet).
+- The listing's address: `https://paddock.prrr.in/hub/index.json` (not live yet).
 
 ## Settled while building (1 January 2027)
 - `paddock.json` is always one of an item's `files`, so that it is signed. Name, about and `file` are taken from it where they differ from the listing.
@@ -65,7 +65,7 @@ A file with shapes and how they move, never code, so that the page, the Android 
 - `why`: one entry for each word in `may`, and for `internet` either one entry `internet` or one for each host.
 - Bubble, `move`: `x` and `y` are added to where the shape stands; `turn` and `scale` go round its own middle (a path: the middle of its box). Water: surface + sum of `high * sin(2π * (x / long + time * speed))`.
 - Bubble, limits: `at` and `points` -10 to 10, `r` 0 to 10, `width` 0 to 2, `times` ±1000, `wave` 0.05 to 3600, `high` 0 to 2, `long` 0.05 to 20, `speed` ±10.
-- Publishing: `https://hub.paddock.prrr.in/publish/`. The public key: `public-key.txt` here, base64 of the 32 bytes.
+- Publishing: `https://paddock.prrr.in/hub/publish/`. The public key: `public-key.txt` here, base64 of the 32 bytes.
 - Paddock is at version 0.1.0 now: our own items leave `needs` out.
 - Themes, telling colours apart (OKLab distance): red and green at least 0.05; any other two of the terminal's six colours at least 0.04. Fitted to our own themes, as the plan asks. If one of ours is still below, it stays out and is named to the owner; the number isn't lowered again.
 - A `LICENSE` file in the folder is one of the item's `files`. The Hub's own preview is `items/<key>/<version>/preview.webp`, not signed and not one of `files`.

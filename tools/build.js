@@ -3,7 +3,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from 
 const read = (p) => readFileSync(join(ROOT, p), 'utf8'), write = (p, t) => { mkdirSync(dirname(join(ROOT, p)), { recursive: true }); writeFileSync(join(ROOT, p), t); }; const esc = (t) => t.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt()};`);
 const program = config.program ? new URL(config.program).origin : ''; const LINKS = [['themes', 'Themes'], ['bubbles', 'Bubbles'], ['effects', 'Effects'], ['plugins', 'Plugins'], ['make', 'Make'], ['docs', 'Docs'], ['publish', 'Publish']];
 export function page({ path, title, about, body, scripts = [], type = '', head = '', text = '' }) {
-  const up = '../'.repeat(path.split('/').length - 1) || './', here = path.split('/')[0]; const root = path === '404.html' ? '/' : up;
+  const up = '../'.repeat(path.split('/').length - 1) || './', here = path.split('/')[0]; const root = path === '404.html' ? `${new URL(config.site).pathname.replace(/\/$/, '')}/` : up;
   write(path, `<!doctype html>
 <html lang="en">
 <head>

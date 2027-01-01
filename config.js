@@ -4,5 +4,5 @@ export default {
   program: '', // the address of the hub program, for publishing, such as https://api.example.com. Empty: “publishing opens soon”. Run tools/build.js after a change
   repo: 'https://github.com/craftpip/paddock-hub', // where a report goes while there is no hub program
   paddock: 'https://github.com/craftpip/paddock',
-  site: 'https://hub.paddock.prrr.in',
+  site: 'https://paddock.prrr.in/hub',
 };
