@@ -12,6 +12,7 @@ let sheet = null; if ($('menu')) $('menu').onclick = () => {
 };
 const find = () => import('./search.js').then((s) => s.open(), () => toast('The search can’t be loaded just now')); if ($('finder')) $('finder').onclick = find;
 addEventListener('keydown', (e) => { if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !document.querySelector('dialog[open]') && !e.target.closest?.('input, textarea, select, [contenteditable]')) { e.preventDefault(); find(); } });
+if (location.hash === '#search') { history.replaceState(null, '', location.pathname + location.search); find(); } // from the bar of Paddock's website
 for (const a of document.querySelectorAll('[data-support]')) { const to = https(config.sponsor); if (to) { a.href = to; a.hidden = false; } }
 
 /** The hub program’s address without a last slash, or nothing. Only https, or this computer while it is being built. */

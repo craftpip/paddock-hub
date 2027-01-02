@@ -1,4 +1,4 @@
-// Every page in a real browser, at 360, 800 and 1400 px, dark and light: the bar has one height and its parts one place, nothing is wider than the page, nothing goes wrong, all links lead somewhere.
+// Every page in a real browser, at 360, 412, 800, 1300 and 1400 px, dark and light: the bar has one height and its parts one place, nothing is wider than the page, nothing goes wrong, all links lead somewhere.
 // Then the docs: search, menu, Copy, and the mark along “On this page”. node tools/try-pages.js. TELL=1 prints the heights.
 import assert from 'node:assert/strict'; import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'; import { join } from 'node:path'; import { ROOT, browser } from './chrome.js'; import config from '../config.js';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms)); const until = async (c, test, what) => { for (let n = 0; n < 100; n++) { if (await c.run(test)) return; await sleep(50); } assert.fail(what); };
@@ -13,14 +13,14 @@ assert.deepEqual(wrong, []);
 // ---------- each page at each size
 const PARTS = `[...document.querySelectorAll('.bar, .bar > *')].map((e) => { const r = e.getBoundingClientRect(); return [e.id || e.className, r.x, r.y, r.width, r.height].join(' '); }).join('|')`;
 const WATCH = `window.shifts = []; new PerformanceObserver((l) => { for (const e of l.getEntries()) for (const s of e.sources) if (s.node?.parentElement?.closest?.('.bar') || s.node?.classList?.contains('bar')) shifts.push(s.node.id || s.node.className || s.node.textContent); }).observe({ type: 'layout-shift', buffered: true });`;
-const heights = {}; const lanes = [360, 800, 1400].flatMap((w) => [[w, 0], [w, 1]]);
+const heights = {}; const lanes = [360, 412, 800, 1300, 1400].flatMap((w) => [[w, 0], [w, 1]]);
 await Promise.all(lanes.map(async ([w, half]) => {
   const c = await browser(); try {
     await c.cdp('Page.addScriptToEvaluateOnNewDocument', { source: WATCH });
     for (const p of PAGES.filter((_, n) => n % 2 === half)) for (const dark of [true, false]) {
-      await c.size(w, 800, { dark, phone: w === 360 }); const was = c.logs.length; await c.go(p); const first = await c.run(PARTS); if (/item/.test(p)) await until(c, '!!document.querySelector(".itemMain")', `${p} isn’t drawn`); await sleep(120); await c.run('document.fonts.ready.then(() => 1)');
+      await c.size(w, 800, { dark, phone: w < 500 }); const was = c.logs.length; await c.go(p); const first = await c.run(PARTS); if (/item/.test(p)) await until(c, '!!document.querySelector(".itemMain")', `${p} isn’t drawn`); await sleep(120); await c.run('document.fonts.ready.then(() => 1)');
       const at = await c.run(PARTS), name = `${p} at ${w}, ${dark ? 'dark' : 'light'}`; assert.equal(at, first, `${name}: the bar moved while it loaded`); assert.deepEqual(await c.run('shifts'), [], `${name}: something in the bar jumped`);
-      (heights[w] ||= new Map()).set(at, [...(heights[w].get(at) || []), p]); assert.equal(await c.run('document.querySelector(".bar").offsetHeight'), 56, name); assert.ok(await c.run('document.documentElement.scrollWidth <= innerWidth'), `${name}: wider than the page`); const logs = c.logs.slice(was).filter((l) => !/favicon/.test(l)); assert.deepEqual(logs, [], name);
+      (heights[w] ||= new Map()).set(at, [...(heights[w].get(at) || []), p]); assert.equal(await c.run('document.querySelector(".bar").offsetHeight'), 49, name); assert.ok(await c.run('document.documentElement.scrollWidth <= innerWidth'), `${name}: wider than the page`); const logs = c.logs.slice(was).filter((l) => !/favicon/.test(l)); assert.deepEqual(logs, [], name);
       if (p === '/docs/api/' || p === '/') { await c.run('scrollTo(0, 2500)'); await sleep(60); assert.equal(await c.run('document.querySelector(".bar").getBoundingClientRect().top'), 0, `${name}: the bar stays`); }
     }
   } finally { await c.close(); }
@@ -43,8 +43,8 @@ const c = await browser(); try {
   await key('/', 'Slash'); await until(c, '!!document.querySelector(".search[open]")', 'opens again'); await c.run('(() => { const i = document.querySelector(".search input"); i.value = "troubleshooting"; i.oninput(); })()'); await until(c, 'document.querySelector(".hit")?.href.endsWith("/docs/troubleshooting/")', 'a page by its title'); await key('Enter'); await until(c, 'location.pathname === "/docs/troubleshooting/"', 'Enter opens it');
   // narrow: the menu and the fold-out
   await c.size(360, 740, { phone: true }); await c.go('/docs/scripts/'); assert.deepEqual(await c.run('[".side", ".right", ".bar .links"].map((s) => getComputedStyle(document.querySelector(s)).display)'), ['none', 'none', 'none']); await c.run('document.getElementById("menu").click()'); assert.equal(await c.run('document.querySelectorAll(".sheet[open] a").length'), await c.run('document.querySelectorAll(".docNav a, .bar .links a").length / 1 - document.querySelectorAll(".sheet .docNav a").length')); assert.equal(await c.run('document.querySelector(".sheet .docNav [aria-current]").textContent'), 'Scripts and jobs'); const small = await c.run('[...document.querySelectorAll(".bar button, .sheet a, .sheet button, .copy, .onPage summary, .onPage a")].filter((e) => e.offsetParent && e.offsetHeight < 32).map((e) => e.textContent)'); assert.deepEqual(small, [], 'big enough to press'); await key('Escape'); await until(c, '!document.querySelector(".sheet[open]")', 'the menu closes');
-  await c.run('document.querySelector(".onPage summary").click(); document.querySelector(".onPage li:nth-child(3) a").click()'); await sleep(80); assert.equal(await c.run('document.querySelector(".onPage").open'), false); const top = await c.run('document.querySelector(location.hash).getBoundingClientRect().top'); assert.ok(top >= 56 && top < 140, `the part is below the bar: ${top}`);
+  await c.run('document.querySelector(".onPage summary").click(); document.querySelector(".onPage li:nth-child(3) a").click()'); await sleep(80); assert.equal(await c.run('document.querySelector(".onPage").open'), false); const top = await c.run('document.querySelector(location.hash).getBoundingClientRect().top'); assert.ok(top >= 49 && top < 140, `the part is below the bar: ${top}`);
   // the button for dark and light keeps its place
   const before = await c.run(PARTS); await c.run('document.getElementById("shade").click()'); assert.equal(await c.run(PARTS), before); assert.deepEqual(c.logs, []);
 } finally { await c.close(); }
-console.log(`All right: ${PAGES.length} pages at 3 sizes in 2 colours, ${links} links, and search, menu, Copy and marks in the docs.`);
+console.log(`All right: ${PAGES.length} pages at 5 sizes in 2 colours, ${links} links, and search, menu, Copy and marks in the docs.`);

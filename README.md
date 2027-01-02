@@ -9,7 +9,7 @@ Themes, effects, bubbles and plugins that people share for [Paddock](https://git
 | `PROGRAM.md` | What the publish page and the review expect of the hub program |
 | `config.js` | The addresses: sponsors page, hub program, repos. What has no address yet is hidden |
 | `src/` | The pages and the docs, as they are written. `node tools/build.js` makes the HTML, the plain text and the docs' search from them. `src/not-yet.md` is the note on what the public Paddock doesn't have yet: change it when it has |
-| `js/`, `css/`, `font/`, `img/` | What the pages load. `js/format.js` has all the checks, for the tool and the makers |
+| `js/`, `css/`, `font/`, `img/` | What the pages load. `js/format.js` has all the checks, for the tool and the makers. `css/site.css` and the three fonts in it are the same in Paddock's own website (`docs/` in its repo) |
 | `own/` | Our own bubbles |
 
 Nothing has to be installed: Node 22 or newer, and Chrome for the previews and the tests that use a browser.
@@ -29,4 +29,4 @@ node tools/look.js <folder> /make/theme/   # pictures of a page, phone and compu
 
 The private key that signs is made by `node tools/hub.js key` in `~/.config/paddock-hub/` and never leaves that computer. Keep a copy of it somewhere safe: without it nothing new can be signed for the Paddocks that hold `public-key.txt`.
 
-MIT licence. The items have licences of their own. Geist, the font, has its licence in `font/`.
+MIT licence. The items have licences of their own. The fonts have theirs in `font/`.
