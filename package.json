@@ -1,1 +1,1 @@
-{ "name": "paddock-hub", "private": true, "type": "module", "license": "MIT", "scripts": { "test": "node tools/test.js && node tools/try.js && node tools/try-pages.js && node tools/try-publish.js && node tools/try-review.js", "verify": "node tools/hub.js verify" } }
+{ "name": "paddock-hub", "private": true, "type": "module", "license": "MIT", "scripts": { "test": "node tools/test.js && node tools/try-review.js", "verify": "node tools/hub.js verify" } }

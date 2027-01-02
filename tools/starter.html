@@ -1,7 +1,7 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>A plugin at work</title><link rel="stylesheet" href="../css/window.css">
-<style>@font-face{font-family:Geist;src:url(../font/geist.woff2);font-weight:100 900}@font-face{font-family:"Geist Mono";src:url(../font/geist-mono.woff2);font-weight:100 900}body{margin:0;width:720px;height:420px;overflow:hidden}.pw{height:420px}.pw-side{display:none}iframe{flex:none;width:300px;border:0;border-left:1px solid var(--line);background:var(--bg)}iframe[hidden]{display:none}.pw-foot .st{margin-left:auto;padding:0 14px;color:var(--text);font-weight:600}.pw-dots{display:none!important}</style>
+<!doctype html><html lang="en"><meta charset="utf-8"><title>A plugin at work</title><link rel="stylesheet" href="/css/window.css">
+<style>@font-face{font-family:Geist;src:url(/font/geist.woff2);font-weight:100 900}@font-face{font-family:"Geist Mono";src:url(/font/geist-mono.woff2);font-weight:100 900}body{margin:0;width:720px;height:420px;overflow:hidden}.pw{height:420px}.pw-side{display:none}iframe{flex:none;width:300px;border:0;border-left:1px solid var(--line);background:var(--bg)}iframe[hidden]{display:none}.pw-foot .st{margin-left:auto;padding:0 14px;color:var(--text);font-weight:600}.pw-dots{display:none!important}</style>
 <script type="module">
-import { paddockWindow, MIDNIGHT, el } from '../js/draw.js'; import { PAGE } from '../js/format.js';
+import { paddockWindow, MIDNIGHT, el } from '/js/draw.js'; import { PAGE } from '/js/format.js';
 window.show = async ({ id, kit, code, kept }) => {
   const w = paddockWindow(MIDNIGHT); w.classList.add('fixed'); document.body.replaceChildren(w); const f = el('iframe', { hidden: true }); f.sandbox = 'allow-scripts'; w.querySelector('.pw-mid').append(f); const look = Object.fromEntries(PAGE.map((k) => [`--${k}`, MIDNIGHT.page[k]])); const buttons = {};
   addEventListener('message', (e) => { const m = e.source === f.contentWindow && e.data?.paddockPlugin; if (!m) return; const a = m.a || {}; let value = null;

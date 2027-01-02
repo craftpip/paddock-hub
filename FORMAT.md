@@ -1,6 +1,6 @@
 # Paddock Hub: the formats, version 1
 
-Shared by Paddock, the Hub's websites (this repo) and the hub program. A change is made here first.
+Shared by Paddock, its website (`docs/` in Paddock's repo) and the hub program. A change is made here first.
 
 ## paddock.json, in the author's repo or folder
 ```json
@@ -57,7 +57,7 @@ A file with shapes and how they move, never code, so that the page, the Android 
 - `sig`: Ed25519, base64, over this UTF-8 text with `\n` after each line: `paddock-hub-1`, key, version, type, then `<sha256> <path>` for each file, sorted by path. For `removed`: `paddock-hub-removed-1`, key, versions, on, why. The private key stays on the owner's computer in `~/.config/paddock-hub/`, never in a repo, a log or the hub program. Paddock holds the public key.
 - Paddock installs from the Hub only with a right signature and right sha256 of every file. From a folder or a GitHub address it installs unsigned, and says so.
 - `removed`: Paddock warns everybody who has it, and switches it off.
-- The listing's address: `https://paddock.prrr.in/hub/index.json` (not live yet).
+- The listing's address: `https://craftpip.github.io/paddock-hub/index.json`.
 
 ## Settled while building (1 January 2027)
 - `paddock.json` is always one of an item's `files`, so that it is signed. Name, about and `file` are taken from it where they differ from the listing.

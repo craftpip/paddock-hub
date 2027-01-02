@@ -1,8 +1,8 @@
-# What the websites expect of the hub program
+# What the website expects of the hub program
 
 Its address is `program` in `config.js`. While that is empty, the publish page says that publishing opens soon, and reports go to GitHub. After a change run `node tools/build.js`, which also allows the address in each page's Content-Security-Policy.
 
-The publish page (`js/publish.js`) uses these. Answers are JSON. Each request has `credentials: include`, so the program answers with `Access-Control-Allow-Credentials: true` and the website's own origin, never `*`. It must refuse a POST whose `Origin` isn't the website's.
+The publish page (`docs/js/publish.js` in Paddock's repo) uses these. Answers are JSON. Each request has `credentials: include`, so the program answers with `Access-Control-Allow-Credentials: true` and the website's own origin, never `*`. It must refuse a POST whose `Origin` isn't the website's.
 
 | Request | Answer |
 |---|---|

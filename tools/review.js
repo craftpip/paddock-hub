@@ -2,7 +2,7 @@
 // Saying yes, on the owner's computer: gets what waits at the hub program, checks it, signs it, commits it, and after a second question pushes it.
 // Files of strangers are only read: nothing of theirs is run or installed, and what they wrote is printed without control characters.
 import { spawnSync } from 'node:child_process'; import { createHash, randomBytes } from 'node:crypto'; import { existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { dirname, join } from 'node:path'; import { createInterface } from 'node:readline/promises'; import { parseArgs } from 'node:util';
-import * as F from '../js/format.js'; import * as H from './hub.js'; import { ROOT } from './chrome.js'; import config from '../config.js';
+import * as F from '../../paddock/docs/js/format.js'; import * as H from './hub.js'; import { ROOT } from './chrome.js'; import config from '../../paddock/docs/js/config.js';
 const HUB = process.env.PADDOCK_HUB_ROOT || ROOT, KEYS = process.env.PADDOCK_HUB_KEYS || join(process.env.HOME, '.config/paddock-hub'), TOKEN = join(KEYS, 'review-token');
 class Stop extends Error {} const stop = (t) => { throw new Stop(t); };
 /** Text of a stranger for a terminal: what can't be seen, or could steer the terminal, is spelled out. */

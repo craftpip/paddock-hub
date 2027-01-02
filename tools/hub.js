@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The Hub's listing: checks item folders, copies them beside index.json, draws their previews and signs them. See FORMAT.md.
 import { createHash, createPrivateKey, createPublicKey, generateKeyPairSync, sign, verify } from 'node:crypto'; import { chmodSync, existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'; import { homedir } from 'node:os'; import { dirname, join, resolve, sep } from 'node:path'; import { parseArgs } from 'node:util';
-import * as F from '../js/format.js'; import { ROOT, browser } from './chrome.js';
+import * as F from '../../paddock/docs/js/format.js'; import { ROOT, browser } from './chrome.js';
 const KEYS = process.env.PADDOCK_HUB_KEYS || join(homedir(), '.config/paddock-hub'), PRIVATE = join(KEYS, 'private-key.pem'); const HUB = process.env.PADDOCK_HUB_ROOT || ROOT, INDEX = join(HUB, 'index.json'), PUBLIC = join(HUB, 'public-key.txt');
 const say = (...a) => console.log(...a); class Stop extends Error {} const stop = (t) => { throw new Stop(t); }; const sha = (b) => createHash('sha256').update(b).digest('hex');
 
@@ -54,7 +54,7 @@ export async function add(x, dir, { login, author = '', repo = '', commit = '', 
   const entry = { key, type: m.type, id: m.id, name: m.name, version: m.version, about: m.about, file: m.file, licence: m.licence, tags: m.tags || [], icon: m.icon || '', screenshots: m.screenshots || [], needs: m.needs || '', may: plugin?.head.may || [], internet: plugin?.head.internet || [], scripts, why: m.why || {}, author: { login, name: author }, repo, commit, published: old?.published || day, reviewed: day, featured: featured ?? old?.featured ?? false, files: listed, sig: '' };
   entry.sig = signed(F.signText(entry)); x.items = [...x.items.filter((i) => i !== old), entry]; return { entry, list };
 }
-export const pictures = async () => { const c = await browser(); await c.size(640, 400, { scale: 1 }); await c.go('/tools/preview.html'); for (let i = 0; i < 100 && !(await c.run('!!window.ready')); i++) await new Promise((r) => setTimeout(r, 30)); return c; };
+export const pictures = async () => { const c = await browser(); await c.size(640, 400, { scale: 1 }); await c.go('/data/tools/preview.html'); for (let i = 0; i < 100 && !(await c.run('!!window.ready')); i++) await new Promise((r) => setTimeout(r, 30)); return c; };
 
 /** Reads the whole listing as Paddock would: every signature, every file. */
 export function verifyAll(x = readIndex()) {

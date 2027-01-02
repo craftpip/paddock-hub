@@ -1,6 +1,6 @@
 // Puts Paddock's own items on the Hub: node tools/seed.js <paddock's folder>. It reads there and changes nothing. What doesn't pass stays out, and is reported.
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
-import * as F from '../js/format.js'; import { add, look, makeKey, pictures, readIndex, report, writeIndex } from './hub.js'; import { starterPictures } from './starters.js';
+import * as F from '../../paddock/docs/js/format.js'; import { add, look, makeKey, pictures, readIndex, report, writeIndex } from './hub.js'; import { starterPictures } from './starters.js';
 const from = process.argv[2]; if (!from) throw new Error('Give Paddock’s folder.');
 const code = readFileSync(join(from, 'ui/themes.js'), 'utf8'); const built = new Function(`${code.slice(code.indexOf('const THEMES'), code.indexOf('// Themes downloaded'))};return THEMES`)();
 const said = new Function(`${readFileSync(join(from, 'docs/gallery/data.js'), 'utf8')};return GALLERY`)().themes; const extra = JSON.parse(readFileSync(join(from, 'docs/extras/extras.json'), 'utf8')).themes.map((t) => ({ ...t, id: t.id.replace(/^x-/, ''), page: t.page.split(' ').map((c) => `#${c}`), term: t.term.split(' ').map((c) => `#${c}`) }));
